@@ -1,0 +1,9038 @@
+{
+ "meta": {
+  "title": "Three songs",
+  "titleJa": "三つの歌",
+  "songs": [
+   {
+    "id": "red",
+    "title": "RED…[em]",
+    "artist": "DIR EN GREY",
+    "short": "RED…[em]",
+    "credit": "DIR EN GREY · 2003 single (also on the album VULGAR) · lyrics by 京 (Kyo)",
+    "summary": "The singer is alone in a room: crimson walls, a rosary, scattered petals, perfume and black-and-white photos, and the person he loves is gone. Children singing hymns at a new church, a carousel that keeps turning, and her photo in his sweaty hand keep her in his mind. He repeats a wish to cut away uncomfortable wings and be free, but the door stays shut."
+   },
+   {
+    "id": "c",
+    "title": "C",
+    "artist": "DIR EN GREY",
+    "short": "C",
+    "credit": "DIR EN GREY · 2005, from the album Withering to death. · lyrics by 京 (Kyo)",
+    "summary": "The song sneers at greed and fake smiles: money thrown around until the heart is lost, and love hidden under fine clothes that is really just a polite grin. It says that looking straight at reality with both eyes matters more than an easy answer. A distant, god-like figure only talks and never embraces him, and the song ends by urging anyone who has forgotten how to shout to shout, and to live."
+   },
+   {
+    "id": "straw",
+    "title": "Straw to hell",
+    "artist": "Benny Herrmann",
+    "short": "Straw to hell",
+    "credit": "Written by Benny Herrmann",
+    "summary": "A dark twist on the old straw-millionaire tale (わらしべ長者). After falling on temple stairs, the singer picks up a single straw and, taking a voice he hears as God's, keeps trading up: candy, a doll, gold, cattle and a mansion. Every trade adds zeros to his fortune and curses with them, and the straw turns into a chain around his neck. The song ends by asking what the hand that grabbed the riches will finally let go of."
+   }
+  ],
+  "note": "Vocabulary study for an adult learner. Short song fragments are marked as snippets. Every other sentence is original."
+ },
+ "kanji": [
+  {
+   "kanji": "部",
+   "meaning": "section; part",
+   "on": [
+    "ブ"
+   ],
+   "kun": [],
+   "featured": "へ",
+   "example": {
+    "word": "部屋",
+    "reading": "へや",
+    "answer": "へ"
+   },
+   "note": "部屋 (へや, a room) is a special reading of 部 and 屋 together.",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "屋",
+   "meaning": "roof; shop; house",
+   "on": [
+    "オク"
+   ],
+   "kun": [
+    "や"
+   ],
+   "featured": "や",
+   "example": {
+    "word": "部屋",
+    "reading": "へや",
+    "answer": "や"
+   },
+   "note": "部屋 is へや. 屋敷 is やしき.",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "紅",
+   "meaning": "crimson",
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "べに",
+    "くれない"
+   ],
+   "featured": "べに",
+   "example": {
+    "word": "紅色",
+    "reading": "べにいろ",
+    "answer": "べに"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "色",
+   "meaning": "color",
+   "on": [
+    "ショク"
+   ],
+   "kun": [
+    "いろ"
+   ],
+   "featured": "いろ",
+   "example": {
+    "word": "紅色",
+    "reading": "べにいろ",
+    "answer": "いろ"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "壁",
+   "meaning": "wall",
+   "on": [
+    "ヘキ"
+   ],
+   "kun": [
+    "かべ"
+   ],
+   "featured": "かべ",
+   "example": {
+    "word": "壁",
+    "reading": "かべ",
+    "answer": "かべ"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "架",
+   "meaning": "hang; lay across",
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "か(ける)"
+   ],
+   "featured": "かける",
+   "example": {
+    "word": "架ける",
+    "reading": "かける",
+    "answer": "かける"
+   },
+   "note": "The song says 架けた.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "散",
+   "meaning": "scatter",
+   "on": [
+    "サン"
+   ],
+   "kun": [
+    "ち(る)",
+    "ち(らす)"
+   ],
+   "featured": "ちら",
+   "example": {
+    "word": "散らばる",
+    "reading": "ちらばる",
+    "answer": "ちら"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "花",
+   "meaning": "flower",
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "はな"
+   ],
+   "featured": "はな",
+   "example": {
+    "word": "花びら",
+    "reading": "はなびら",
+    "answer": "はな"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "香",
+   "meaning": "fragrance",
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "かお(る)",
+    "か"
+   ],
+   "featured": "かおる",
+   "example": {
+    "word": "香る",
+    "reading": "かおる",
+    "answer": "かおる"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "君",
+   "meaning": "you",
+   "on": [
+    "クン"
+   ],
+   "kun": [
+    "きみ"
+   ],
+   "featured": "きみ",
+   "example": {
+    "word": "君",
+    "reading": "きみ",
+    "answer": "きみ"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "居",
+   "meaning": "be (animate)",
+   "on": [
+    "キョ"
+   ],
+   "kun": [
+    "い(る)"
+   ],
+   "featured": "いる",
+   "example": {
+    "word": "居る",
+    "reading": "いる",
+    "answer": "いる"
+   },
+   "note": "The song says 居ない.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "上",
+   "meaning": "above; up",
+   "on": [
+    "ジョウ"
+   ],
+   "kun": [
+    "うえ",
+    "あ(がる)"
+   ],
+   "featured": "うえ",
+   "example": {
+    "word": "上",
+    "reading": "うえ",
+    "answer": "うえ"
+   },
+   "note": "The song says ソファーの上. 上がる is あがる.",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "目",
+   "meaning": "eye",
+   "on": [
+    "モク"
+   ],
+   "kun": [
+    "め"
+   ],
+   "featured": "め",
+   "example": {
+    "word": "目の前",
+    "reading": "めのまえ",
+    "answer": "め"
+   },
+   "note": "目の前 is めのまえ. 目蓋 is the special reading まぶた, where 目 is ま.",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "蓋",
+   "meaning": "lid",
+   "on": [
+    "ガイ"
+   ],
+   "kun": [
+    "ふた"
+   ],
+   "featured": "ぶた",
+   "example": {
+    "word": "目蓋",
+    "reading": "まぶた",
+    "answer": "ぶた"
+   },
+   "note": "目蓋 (まぶた, eyelid) is a special reading.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "下",
+   "meaning": "below; down",
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "した",
+    "お(ろす)"
+   ],
+   "featured": "おろ",
+   "example": {
+    "word": "下ろす",
+    "reading": "おろす",
+    "answer": "おろ"
+   },
+   "note": "The song says 目蓋下ろした. In C, 下 is した.",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "kanji": "灰",
+   "meaning": "ash",
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "はい"
+   ],
+   "featured": "はい",
+   "example": {
+    "word": "灰",
+    "reading": "はい",
+    "answer": "はい"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "夢",
+   "meaning": "dream",
+   "on": [
+    "ム"
+   ],
+   "kun": [
+    "ゆめ"
+   ],
+   "featured": "ゆめ",
+   "example": {
+    "word": "夢",
+    "reading": "ゆめ",
+    "answer": "ゆめ"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "静",
+   "meaning": "quiet",
+   "on": [
+    "セイ"
+   ],
+   "kun": [
+    "しず(か)"
+   ],
+   "featured": "しず",
+   "example": {
+    "word": "静か",
+    "reading": "しずか",
+    "answer": "しず"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "映",
+   "meaning": "reflect; project",
+   "on": [
+    "エイ"
+   ],
+   "kun": [
+    "うつ(る)",
+    "うつ(す)"
+   ],
+   "featured": "えい",
+   "example": {
+    "word": "映画",
+    "reading": "えいが",
+    "answer": "えい"
+   },
+   "note": "映画 is えいが. 映し出す uses うつ.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "画",
+   "meaning": "picture",
+   "on": [
+    "ガ",
+    "カク"
+   ],
+   "kun": [],
+   "featured": "が",
+   "example": {
+    "word": "映画",
+    "reading": "えいが",
+    "answer": "が"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "笑",
+   "meaning": "laugh; smile",
+   "on": [
+    "ショウ"
+   ],
+   "kun": [
+    "わら(う)",
+    "え(む)"
+   ],
+   "featured": "わらう",
+   "example": {
+    "word": "笑う",
+    "reading": "わらう",
+    "answer": "わらう"
+   },
+   "note": "笑う is わらう. 微笑み uses え, and 笑顔 uses え.",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "意",
+   "meaning": "meaning; mind",
+   "on": [
+    "イ"
+   ],
+   "kun": [],
+   "featured": "い",
+   "example": {
+    "word": "意味",
+    "reading": "いみ",
+    "answer": "い"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "味",
+   "meaning": "taste",
+   "on": [
+    "ミ"
+   ],
+   "kun": [
+    "あじ"
+   ],
+   "featured": "み",
+   "example": {
+    "word": "意味",
+    "reading": "いみ",
+    "answer": "み"
+   },
+   "note": "意味 is いみ. 味 on its own is あじ.",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "出",
+   "meaning": "go out; put out",
+   "on": [
+    "シュツ"
+   ],
+   "kun": [
+    "で(る)",
+    "だ(す)"
+   ],
+   "featured": "だす",
+   "example": {
+    "word": "映し出す",
+    "reading": "うつしだす",
+    "answer": "だす"
+   },
+   "note": "映し出す uses だす. 出来た uses で.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "月",
+   "meaning": "moon; month",
+   "on": [
+    "ゲツ"
+   ],
+   "kun": [
+    "つき"
+   ],
+   "featured": "つき",
+   "example": {
+    "word": "月型",
+    "reading": "つきがた",
+    "answer": "つき"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "型",
+   "meaning": "model; shape",
+   "on": [
+    "ケイ"
+   ],
+   "kun": [
+    "かた"
+   ],
+   "featured": "がた",
+   "example": {
+    "word": "月型",
+    "reading": "つきがた",
+    "answer": "がた"
+   },
+   "note": "型 becomes がた after つき.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "今",
+   "meaning": "now",
+   "on": [
+    "コン"
+   ],
+   "kun": [
+    "いま"
+   ],
+   "featured": "いま",
+   "example": {
+    "word": "今",
+    "reading": "いま",
+    "answer": "いま"
+   },
+   "note": "今 is いま. 今日 is きょう.",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "kanji": "照",
+   "meaning": "shine; light up",
+   "on": [
+    "ショウ"
+   ],
+   "kun": [
+    "て(る)",
+    "て(らす)"
+   ],
+   "featured": "てらす",
+   "example": {
+    "word": "照らす",
+    "reading": "てらす",
+    "answer": "てらす"
+   },
+   "note": "The song says 照らしてる.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "大",
+   "meaning": "big",
+   "on": [
+    "ダイ",
+    "タイ"
+   ],
+   "kun": [
+    "おお(きい)"
+   ],
+   "featured": "だい",
+   "example": {
+    "word": "大好き",
+    "reading": "だいすき",
+    "answer": "だい"
+   },
+   "note": "大好き and 大事 use だい. 大きな uses おお.",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "好",
+   "meaning": "like",
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "す(き)",
+    "この(む)"
+   ],
+   "featured": "す",
+   "example": {
+    "word": "大好き",
+    "reading": "だいすき",
+    "answer": "す"
+   },
+   "note": "好き is すき.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "浮",
+   "meaning": "float",
+   "on": [
+    "フ"
+   ],
+   "kun": [
+    "う(かぶ)"
+   ],
+   "featured": "うかぶ",
+   "example": {
+    "word": "浮かぶ",
+    "reading": "うかぶ",
+    "answer": "うかぶ"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "洗",
+   "meaning": "wash",
+   "on": [
+    "セン"
+   ],
+   "kun": [
+    "あら(う)"
+   ],
+   "featured": "せん",
+   "example": {
+    "word": "洗面台",
+    "reading": "せんめんだい",
+    "answer": "せん"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "面",
+   "meaning": "face; surface",
+   "on": [
+    "メン"
+   ],
+   "kun": [
+    "おも"
+   ],
+   "featured": "めん",
+   "example": {
+    "word": "洗面台",
+    "reading": "せんめんだい",
+    "answer": "めん"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "台",
+   "meaning": "stand; platform",
+   "on": [
+    "ダイ",
+    "タイ"
+   ],
+   "kun": [],
+   "featured": "だい",
+   "example": {
+    "word": "洗面台",
+    "reading": "せんめんだい",
+    "answer": "だい"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "飾",
+   "meaning": "decorate",
+   "on": [
+    "ショク"
+   ],
+   "kun": [
+    "かざ(る)"
+   ],
+   "featured": "かざ",
+   "example": {
+    "word": "飾り付ける",
+    "reading": "かざりつける",
+    "answer": "かざ"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "付",
+   "meaning": "attach",
+   "on": [
+    "フ"
+   ],
+   "kun": [
+    "つ(く)",
+    "つ(ける)"
+   ],
+   "featured": "つける",
+   "example": {
+    "word": "飾り付ける",
+    "reading": "かざりつける",
+    "answer": "つける"
+   },
+   "note": "飾り付ける and 染み付く use つく/つける.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "水",
+   "meaning": "water",
+   "on": [
+    "スイ"
+   ],
+   "kun": [
+    "みず"
+   ],
+   "featured": "すい",
+   "example": {
+    "word": "香水",
+    "reading": "こうすい",
+    "answer": "すい"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "白",
+   "meaning": "white",
+   "on": [
+    "ハク"
+   ],
+   "kun": [
+    "しろ"
+   ],
+   "featured": "しろ",
+   "example": {
+    "word": "白黒",
+    "reading": "しろくろ",
+    "answer": "しろ"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "黒",
+   "meaning": "black",
+   "on": [
+    "コク"
+   ],
+   "kun": [
+    "くろ"
+   ],
+   "featured": "くろ",
+   "example": {
+    "word": "白黒",
+    "reading": "しろくろ",
+    "answer": "くろ"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "写",
+   "meaning": "copy; photograph",
+   "on": [
+    "シャ"
+   ],
+   "kun": [
+    "うつ(す)"
+   ],
+   "featured": "しゃ",
+   "example": {
+    "word": "写真",
+    "reading": "しゃしん",
+    "answer": "しゃ"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "真",
+   "meaning": "true",
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "ま"
+   ],
+   "featured": "しん",
+   "example": {
+    "word": "写真",
+    "reading": "しゃしん",
+    "answer": "しん"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "泣",
+   "meaning": "cry",
+   "on": [
+    "キュウ"
+   ],
+   "kun": [
+    "な(く)"
+   ],
+   "featured": "なく",
+   "example": {
+    "word": "泣く",
+    "reading": "なく",
+    "answer": "なく"
+   },
+   "note": "The song says 泣いてる.",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "見",
+   "meaning": "see",
+   "on": [
+    "ケン"
+   ],
+   "kun": [
+    "み(る)",
+    "み(える)"
+   ],
+   "featured": "みえる",
+   "example": {
+    "word": "見える",
+    "reading": "みえる",
+    "answer": "みえる"
+   },
+   "note": "見える is みえる. 目に見える.",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "kanji": "物",
+   "meaning": "thing",
+   "on": [
+    "ブツ"
+   ],
+   "kun": [
+    "もの"
+   ],
+   "featured": "もの",
+   "example": {
+    "word": "物",
+    "reading": "もの",
+    "answer": "もの"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "全",
+   "meaning": "all",
+   "on": [
+    "ゼン"
+   ],
+   "kun": [
+    "すべて"
+   ],
+   "featured": "すべ",
+   "example": {
+    "word": "全て",
+    "reading": "すべて",
+    "answer": "すべ"
+   },
+   "note": "全て is すべて. 全部 is ぜんぶ.",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "理",
+   "meaning": "reason; logic",
+   "on": [
+    "リ"
+   ],
+   "kun": [],
+   "featured": "り",
+   "example": {
+    "word": "理由",
+    "reading": "りゆう",
+    "answer": "り"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "由",
+   "meaning": "reason; cause",
+   "on": [
+    "ユ",
+    "ユウ"
+   ],
+   "kun": [
+    "よし"
+   ],
+   "featured": "ゆう",
+   "example": {
+    "word": "理由",
+    "reading": "りゆう",
+    "answer": "ゆう"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "何",
+   "meaning": "what",
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "なに",
+    "なん"
+   ],
+   "featured": "なに",
+   "example": {
+    "word": "何も",
+    "reading": "なにも",
+    "answer": "なに"
+   },
+   "note": "何も is なにも. 何度 and 何桁目 use なん.",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "染",
+   "meaning": "dye; soak",
+   "on": [
+    "セン"
+   ],
+   "kun": [
+    "し(みる)",
+    "そ(める)"
+   ],
+   "featured": "しみ",
+   "example": {
+    "word": "染み付く",
+    "reading": "しみつく",
+    "answer": "しみ"
+   },
+   "note": "The song says 染み付いてる.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "届",
+   "meaning": "reach; deliver",
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "とど(く)"
+   ],
+   "featured": "とどく",
+   "example": {
+    "word": "届く",
+    "reading": "とどく",
+    "answer": "とどく"
+   },
+   "note": "The song says 届かない.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "明",
+   "meaning": "bright; next",
+   "on": [
+    "メイ",
+    "ミョウ"
+   ],
+   "kun": [
+    "あか(るい)",
+    "あ(ける)"
+   ],
+   "featured": "あ",
+   "example": {
+    "word": "明日",
+    "reading": "あした",
+    "answer": "あ"
+   },
+   "note": "明日 (あした, tomorrow) is a special reading.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "日",
+   "meaning": "day; sun",
+   "on": [
+    "ニチ",
+    "ジツ"
+   ],
+   "kun": [
+    "ひ",
+    "か"
+   ],
+   "featured": "した",
+   "example": {
+    "word": "明日",
+    "reading": "あした",
+    "answer": "した"
+   },
+   "note": "明日 is あした. 今日 is きょう. 誕生日 ends in び.",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "kanji": "来",
+   "meaning": "come",
+   "on": [
+    "ライ"
+   ],
+   "kun": [
+    "く(る)",
+    "き(たる)"
+   ],
+   "featured": "き",
+   "example": {
+    "word": "出来る",
+    "reading": "できる",
+    "answer": "き"
+   },
+   "note": "出来た is できた. 来た is きた.",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "教",
+   "meaning": "teach",
+   "on": [
+    "キョウ"
+   ],
+   "kun": [
+    "おし(える)"
+   ],
+   "featured": "きょう",
+   "example": {
+    "word": "教会",
+    "reading": "きょうかい",
+    "answer": "きょう"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "会",
+   "meaning": "meet; gathering",
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "あ(う)"
+   ],
+   "featured": "かい",
+   "example": {
+    "word": "教会",
+    "reading": "きょうかい",
+    "answer": "かい"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "賛",
+   "meaning": "praise",
+   "on": [
+    "サン"
+   ],
+   "kun": [],
+   "featured": "さん",
+   "example": {
+    "word": "賛美歌",
+    "reading": "さんびか",
+    "answer": "さん"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "美",
+   "meaning": "beauty",
+   "on": [
+    "ビ"
+   ],
+   "kun": [
+    "うつく(しい)"
+   ],
+   "featured": "び",
+   "example": {
+    "word": "賛美歌",
+    "reading": "さんびか",
+    "answer": "び"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "歌",
+   "meaning": "song",
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "うた"
+   ],
+   "featured": "か",
+   "example": {
+    "word": "賛美歌",
+    "reading": "さんびか",
+    "answer": "か"
+   },
+   "note": "賛美歌 is さんびか. 歌う is うたう.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "子",
+   "meaning": "child",
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "こ"
+   ],
+   "featured": "こ",
+   "example": {
+    "word": "子供",
+    "reading": "こども",
+    "answer": "こ"
+   },
+   "note": "",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "供",
+   "meaning": "offer; accompany",
+   "on": [
+    "キョウ",
+    "ク"
+   ],
+   "kun": [
+    "とも"
+   ],
+   "featured": "ども",
+   "example": {
+    "word": "子供",
+    "reading": "こども",
+    "answer": "ども"
+   },
+   "note": "子供 becomes ども after こ.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "前",
+   "meaning": "front; before",
+   "on": [
+    "ゼン"
+   ],
+   "kun": [
+    "まえ"
+   ],
+   "featured": "まえ",
+   "example": {
+    "word": "目の前",
+    "reading": "めのまえ",
+    "answer": "まえ"
+   },
+   "note": "",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "通",
+   "meaning": "pass; go through",
+   "on": [
+    "ツウ"
+   ],
+   "kun": [
+    "とお(る)",
+    "かよ(う)"
+   ],
+   "featured": "とおる",
+   "example": {
+    "word": "通る",
+    "reading": "とおる",
+    "answer": "とおる"
+   },
+   "note": "通る is とおる. 通う is かよう.",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "kanji": "度",
+   "meaning": "time; degree",
+   "on": [
+    "ド"
+   ],
+   "kun": [
+    "たび"
+   ],
+   "featured": "たび",
+   "example": {
+    "word": "度",
+    "reading": "たび",
+    "answer": "たび"
+   },
+   "note": "通る度に is たびに. 何度 is なんど.",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "kanji": "俺",
+   "meaning": "I (rough, male)",
+   "on": [],
+   "kun": [
+    "おれ"
+   ],
+   "featured": "おれ",
+   "example": {
+    "word": "俺",
+    "reading": "おれ",
+    "answer": "おれ"
+   },
+   "note": "",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "心",
+   "meaning": "heart; mind",
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "こころ"
+   ],
+   "featured": "こころ",
+   "example": {
+    "word": "心",
+    "reading": "こころ",
+    "answer": "こころ"
+   },
+   "note": "",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "叫",
+   "meaning": "shout",
+   "on": [
+    "キョウ"
+   ],
+   "kun": [
+    "さけ(ぶ)"
+   ],
+   "featured": "さけぶ",
+   "example": {
+    "word": "叫ぶ",
+    "reading": "さけぶ",
+    "answer": "さけぶ"
+   },
+   "note": "The song says 叫んだ.",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "kanji": "忘",
+   "meaning": "forget",
+   "on": [
+    "ボウ"
+   ],
+   "kun": [
+    "わす(れる)"
+   ],
+   "featured": "わすれる",
+   "example": {
+    "word": "忘れる",
+    "reading": "わすれる",
+    "answer": "わすれる"
+   },
+   "note": "",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "kanji": "事",
+   "meaning": "thing; matter",
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "こと"
+   ],
+   "featured": "こと",
+   "example": {
+    "word": "事",
+    "reading": "こと",
+    "answer": "こと"
+   },
+   "note": "綺麗事 ends in ごと.",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "過",
+   "meaning": "pass; exceed",
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "す(ぎる)",
+    "あやま(つ)"
+   ],
+   "featured": "か",
+   "example": {
+    "word": "過去",
+    "reading": "かこ",
+    "answer": "か"
+   },
+   "note": "",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "去",
+   "meaning": "leave; past",
+   "on": [
+    "キョ",
+    "コ"
+   ],
+   "kun": [
+    "さ(る)"
+   ],
+   "featured": "こ",
+   "example": {
+    "word": "過去",
+    "reading": "かこ",
+    "answer": "こ"
+   },
+   "note": "",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "信",
+   "meaning": "believe; trust",
+   "on": [
+    "シン"
+   ],
+   "kun": [],
+   "featured": "しん",
+   "example": {
+    "word": "信じる",
+    "reading": "しんじる",
+    "answer": "しん"
+   },
+   "note": "",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "者",
+   "meaning": "person",
+   "on": [
+    "シャ"
+   ],
+   "kun": [
+    "もの"
+   ],
+   "featured": "もの",
+   "example": {
+    "word": "者",
+    "reading": "もの",
+    "answer": "もの"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "救",
+   "meaning": "save; rescue",
+   "on": [
+    "キュウ"
+   ],
+   "kun": [
+    "すく(う)"
+   ],
+   "featured": "すく",
+   "example": {
+    "word": "救う",
+    "reading": "すくう",
+    "answer": "すく"
+   },
+   "note": "The song says 救われる.",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "馬",
+   "meaning": "horse",
+   "on": [
+    "バ"
+   ],
+   "kun": [
+    "うま"
+   ],
+   "featured": "ば",
+   "example": {
+    "word": "馬鹿",
+    "reading": "ばか",
+    "answer": "ば"
+   },
+   "note": "馬鹿 (ばか, fool) is a special reading. 馬 on its own is うま.",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "鹿",
+   "meaning": "deer",
+   "on": [
+    "ロク"
+   ],
+   "kun": [
+    "しか"
+   ],
+   "featured": "か",
+   "example": {
+    "word": "馬鹿",
+    "reading": "ばか",
+    "answer": "か"
+   },
+   "note": "馬鹿 is ばか.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "回",
+   "meaning": "turn; times",
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "まわ(る)"
+   ],
+   "featured": "まわ",
+   "example": {
+    "word": "回る",
+    "reading": "まわる",
+    "answer": "まわ"
+   },
+   "note": "The song says 回り回り回り続ける.",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "kanji": "続",
+   "meaning": "continue",
+   "on": [
+    "ゾク"
+   ],
+   "kun": [
+    "つづ(く)",
+    "つづ(ける)"
+   ],
+   "featured": "つづける",
+   "example": {
+    "word": "続ける",
+    "reading": "つづける",
+    "answer": "つづける"
+   },
+   "note": "The song says 回り続ける.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "枯",
+   "meaning": "wither",
+   "on": [
+    "コ"
+   ],
+   "kun": [
+    "か(れる)"
+   ],
+   "featured": "かれる",
+   "example": {
+    "word": "枯れる",
+    "reading": "かれる",
+    "answer": "かれる"
+   },
+   "note": "The song says 枯れてる.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "汗",
+   "meaning": "sweat",
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "あせ"
+   ],
+   "featured": "あせ",
+   "example": {
+    "word": "汗",
+    "reading": "あせ",
+    "answer": "あせ"
+   },
+   "note": "The song says 汗ばんだ.",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "手",
+   "meaning": "hand",
+   "on": [
+    "シュ"
+   ],
+   "kun": [
+    "て"
+   ],
+   "featured": "て",
+   "example": {
+    "word": "手",
+    "reading": "て",
+    "answer": "て"
+   },
+   "note": "",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "中",
+   "meaning": "inside; middle",
+   "on": [
+    "チュウ"
+   ],
+   "kun": [
+    "なか"
+   ],
+   "featured": "なか",
+   "example": {
+    "word": "中",
+    "reading": "なか",
+    "answer": "なか"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "握",
+   "meaning": "grip",
+   "on": [
+    "アク"
+   ],
+   "kun": [
+    "にぎ(る)"
+   ],
+   "featured": "にぎる",
+   "example": {
+    "word": "握る",
+    "reading": "にぎる",
+    "answer": "にぎる"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "自",
+   "meaning": "self",
+   "on": [
+    "ジ",
+    "シ"
+   ],
+   "kun": [
+    "みずか(ら)"
+   ],
+   "featured": "じ",
+   "example": {
+    "word": "自由",
+    "reading": "じゆう",
+    "answer": "じ"
+   },
+   "note": "自由 and 自分 both use じ.",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "扉",
+   "meaning": "door",
+   "on": [
+    "ヒ"
+   ],
+   "kun": [
+    "とびら"
+   ],
+   "featured": "とびら",
+   "example": {
+    "word": "扉",
+    "reading": "とびら",
+    "answer": "とびら"
+   },
+   "note": "",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "kanji": "閉",
+   "meaning": "close",
+   "on": [
+    "ヘイ"
+   ],
+   "kun": [
+    "と(じる)",
+    "し(める)",
+    "と(ざす)"
+   ],
+   "featured": "とざす",
+   "example": {
+    "word": "閉ざす",
+    "reading": "とざす",
+    "answer": "とざす"
+   },
+   "note": "The song says 扉は閉ざしたまま. 閉じる is とじる.",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "肉",
+   "meaning": "flesh; meat",
+   "on": [
+    "ニク"
+   ],
+   "kun": [],
+   "featured": "にく",
+   "example": {
+    "word": "肉",
+    "reading": "にく",
+    "answer": "にく"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "割",
+   "meaning": "split; crack",
+   "on": [
+    "カツ"
+   ],
+   "kun": [
+    "わ(る)",
+    "わ(れる)"
+   ],
+   "featured": "われ",
+   "example": {
+    "word": "割れ目",
+    "reading": "われめ",
+    "answer": "われ"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "豚",
+   "meaning": "pig",
+   "on": [
+    "トン"
+   ],
+   "kun": [
+    "ぶた"
+   ],
+   "featured": "ぶた",
+   "example": {
+    "word": "豚",
+    "reading": "ぶた",
+    "answer": "ぶた"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "問",
+   "meaning": "ask; question",
+   "on": [
+    "モン"
+   ],
+   "kun": [
+    "と(う)"
+   ],
+   "featured": "とい",
+   "example": {
+    "word": "問いかける",
+    "reading": "といかける",
+    "answer": "とい"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "満",
+   "meaning": "full; satisfy",
+   "on": [
+    "マン"
+   ],
+   "kun": [
+    "み(ちる)",
+    "み(たす)"
+   ],
+   "featured": "みた",
+   "example": {
+    "word": "満たす",
+    "reading": "みたす",
+    "answer": "みた"
+   },
+   "note": "The song says 満たされた.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "数",
+   "meaning": "number; count",
+   "on": [
+    "スウ"
+   ],
+   "kun": [
+    "かず",
+    "かぞ(える)"
+   ],
+   "featured": "かず",
+   "example": {
+    "word": "数",
+    "reading": "かず",
+    "answer": "かず"
+   },
+   "note": "数 is かず. 数える is かぞえる.",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "金",
+   "meaning": "gold; money",
+   "on": [
+    "キン"
+   ],
+   "kun": [
+    "かね"
+   ],
+   "featured": "かね",
+   "example": {
+    "word": "金",
+    "reading": "かね",
+    "answer": "かね"
+   },
+   "note": "金 is かね (money). 金貨 is きんか.",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "撒",
+   "meaning": "scatter; sprinkle",
+   "on": [
+    "サン"
+   ],
+   "kun": [
+    "ま(く)"
+   ],
+   "featured": "まく",
+   "example": {
+    "word": "撒く",
+    "reading": "まく",
+    "answer": "まく"
+   },
+   "note": "The song says バラ撒き.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "失",
+   "meaning": "lose",
+   "on": [
+    "シツ"
+   ],
+   "kun": [
+    "うしな(う)"
+   ],
+   "featured": "うしなう",
+   "example": {
+    "word": "失う",
+    "reading": "うしなう",
+    "answer": "うしなう"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "剥",
+   "meaning": "peel",
+   "on": [
+    "ハク"
+   ],
+   "kun": [
+    "は(がれる)",
+    "む(く)"
+   ],
+   "featured": "はが",
+   "example": {
+    "word": "剥がれる",
+    "reading": "はがれる",
+    "answer": "はが"
+   },
+   "note": "The song says 剥がれ堕ちた. One furigana site shows そがれ, but はがれる is the usual reading.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "堕",
+   "meaning": "fall; degenerate",
+   "on": [
+    "ダ"
+   ],
+   "kun": [
+    "お(ちる)"
+   ],
+   "featured": "おちる",
+   "example": {
+    "word": "堕ちる",
+    "reading": "おちる",
+    "answer": "おちる"
+   },
+   "note": "堕ちる is おちる, like 落ちる.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "顔",
+   "meaning": "face",
+   "on": [
+    "ガン"
+   ],
+   "kun": [
+    "かお"
+   ],
+   "featured": "かお",
+   "example": {
+    "word": "顔",
+    "reading": "かお",
+    "answer": "かお"
+   },
+   "note": "顔 is かお. 笑顔 ends in がお.",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "娘",
+   "meaning": "girl; daughter",
+   "on": [
+    "ジョウ"
+   ],
+   "kun": [
+    "むすめ"
+   ],
+   "featured": "むすめ",
+   "example": {
+    "word": "娘",
+    "reading": "むすめ",
+    "answer": "むすめ"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "晴",
+   "meaning": "clear (weather)",
+   "on": [
+    "セイ"
+   ],
+   "kun": [
+    "は(れる)"
+   ],
+   "featured": "はれ",
+   "example": {
+    "word": "晴れ着",
+    "reading": "はれぎ",
+    "answer": "はれ"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "着",
+   "meaning": "wear; arrive",
+   "on": [
+    "チャク"
+   ],
+   "kun": [
+    "き(る)",
+    "つ(く)"
+   ],
+   "featured": "ぎ",
+   "example": {
+    "word": "晴れ着",
+    "reading": "はれぎ",
+    "answer": "ぎ"
+   },
+   "note": "晴れ着 becomes ぎ after はれ.",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "愛",
+   "meaning": "love",
+   "on": [
+    "アイ"
+   ],
+   "kun": [],
+   "featured": "あい",
+   "example": {
+    "word": "愛情",
+    "reading": "あいじょう",
+    "answer": "あい"
+   },
+   "note": "愛情, 愛想笑い and 愛 all use あい.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "情",
+   "meaning": "feeling",
+   "on": [
+    "ジョウ"
+   ],
+   "kun": [
+    "なさ(け)"
+   ],
+   "featured": "じょう",
+   "example": {
+    "word": "愛情",
+    "reading": "あいじょう",
+    "answer": "じょう"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "想",
+   "meaning": "think; idea",
+   "on": [
+    "ソウ",
+    "ソ"
+   ],
+   "kun": [],
+   "featured": "そ",
+   "example": {
+    "word": "愛想笑い",
+    "reading": "あいそわらい",
+    "answer": "そ"
+   },
+   "note": "愛想 is あいそ.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "極",
+   "meaning": "extreme",
+   "on": [
+    "キョク"
+   ],
+   "kun": [
+    "きわ(める)"
+   ],
+   "featured": "きわ",
+   "example": {
+    "word": "極めて",
+    "reading": "きわめて",
+    "answer": "きわ"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "難",
+   "meaning": "difficult",
+   "on": [
+    "ナン"
+   ],
+   "kun": [
+    "むずか(しい)"
+   ],
+   "featured": "むずか",
+   "example": {
+    "word": "難しい",
+    "reading": "むずかしい",
+    "answer": "むずか"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "答",
+   "meaning": "answer",
+   "on": [
+    "トウ"
+   ],
+   "kun": [
+    "こた(える)"
+   ],
+   "featured": "とう",
+   "example": {
+    "word": "回答",
+    "reading": "かいとう",
+    "answer": "とう"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "解",
+   "meaning": "untie; solve",
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "と(く)",
+    "わかる"
+   ],
+   "featured": "わかる",
+   "example": {
+    "word": "解る",
+    "reading": "わかる",
+    "answer": "わかる"
+   },
+   "note": "解る is わかる, like 分かる. The song says 解らない.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "現",
+   "meaning": "appear; present",
+   "on": [
+    "ゲン"
+   ],
+   "kun": [
+    "あらわ(れる)"
+   ],
+   "featured": "げん",
+   "example": {
+    "word": "現実",
+    "reading": "げんじつ",
+    "answer": "げん"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "実",
+   "meaning": "fruit; truth",
+   "on": [
+    "ジツ"
+   ],
+   "kun": [
+    "み",
+    "みの(る)"
+   ],
+   "featured": "じつ",
+   "example": {
+    "word": "現実",
+    "reading": "げんじつ",
+    "answer": "じつ"
+   },
+   "note": "現実 and 実際 use じつ.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "両",
+   "meaning": "both",
+   "on": [
+    "リョウ"
+   ],
+   "kun": [],
+   "featured": "りょう",
+   "example": {
+    "word": "両目",
+    "reading": "りょうめ",
+    "answer": "りょう"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "方",
+   "meaning": "direction; side",
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "かた"
+   ],
+   "featured": "ほう",
+   "example": {
+    "word": "方",
+    "reading": "ほう",
+    "answer": "ほう"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "空",
+   "meaning": "sky; empty",
+   "on": [
+    "クウ"
+   ],
+   "kun": [
+    "そら"
+   ],
+   "featured": "そら",
+   "example": {
+    "word": "空",
+    "reading": "そら",
+    "answer": "そら"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "際",
+   "meaning": "edge; occasion",
+   "on": [
+    "サイ"
+   ],
+   "kun": [
+    "きわ"
+   ],
+   "featured": "さい",
+   "example": {
+    "word": "実際",
+    "reading": "じっさい",
+    "answer": "さい"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "世",
+   "meaning": "world; generation",
+   "on": [
+    "セイ",
+    "セ"
+   ],
+   "kun": [
+    "よ"
+   ],
+   "featured": "せ",
+   "example": {
+    "word": "世界",
+    "reading": "せかい",
+    "answer": "せ"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "界",
+   "meaning": "world; boundary",
+   "on": [
+    "カイ"
+   ],
+   "kun": [],
+   "featured": "かい",
+   "example": {
+    "word": "世界",
+    "reading": "せかい",
+    "answer": "かい"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "生",
+   "meaning": "life; birth",
+   "on": [
+    "セイ"
+   ],
+   "kun": [
+    "い(きる)",
+    "う(まれる)"
+   ],
+   "featured": "い",
+   "example": {
+    "word": "生きる",
+    "reading": "いきる",
+    "answer": "い"
+   },
+   "note": "生きる is いきる. 誕生日 uses じょう.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "死",
+   "meaning": "death",
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "し(ぬ)"
+   ],
+   "featured": "し",
+   "example": {
+    "word": "死ぬ",
+    "reading": "しぬ",
+    "answer": "し"
+   },
+   "note": "The song says 何度死んでも.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "向",
+   "meaning": "face; turn toward",
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "む(く)",
+    "む(かう)"
+   ],
+   "featured": "むかう",
+   "example": {
+    "word": "向かう",
+    "reading": "むかう",
+    "answer": "むかう"
+   },
+   "note": "向かう is むかう. 振り向く uses む.",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "声",
+   "meaning": "voice",
+   "on": [
+    "セイ"
+   ],
+   "kun": [
+    "こえ"
+   ],
+   "featured": "こえ",
+   "example": {
+    "word": "声",
+    "reading": "こえ",
+    "answer": "こえ"
+   },
+   "note": "",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "壊",
+   "meaning": "break",
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "こわ(す)",
+    "こわ(れる)"
+   ],
+   "featured": "こわす",
+   "example": {
+    "word": "壊す",
+    "reading": "こわす",
+    "answer": "こわす"
+   },
+   "note": "壊す is こわす. 壊れる is こわれる.",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "殺",
+   "meaning": "kill",
+   "on": [
+    "サツ"
+   ],
+   "kun": [
+    "ころ(す)"
+   ],
+   "featured": "ころす",
+   "example": {
+    "word": "殺す",
+    "reading": "ころす",
+    "answer": "ころす"
+   },
+   "note": "The song says 声を殺せばいい.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "貴",
+   "meaning": "noble; precious",
+   "on": [
+    "キ"
+   ],
+   "kun": [
+    "たっと(い)"
+   ],
+   "featured": "あなた",
+   "example": {
+    "word": "貴方",
+    "reading": "あなた",
+    "answer": "あなた"
+   },
+   "note": "貴方 (あなた, you) is a special reading. The song also says 貴方様.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "様",
+   "meaning": "manner; Mr/Ms",
+   "on": [
+    "ヨウ"
+   ],
+   "kun": [
+    "さま"
+   ],
+   "featured": "さま",
+   "example": {
+    "word": "貴方様",
+    "reading": "あなたさま",
+    "answer": "さま"
+   },
+   "note": "貴方様 and 神様 use さま.",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "決",
+   "meaning": "decide",
+   "on": [
+    "ケツ"
+   ],
+   "kun": [
+    "き(める)"
+   ],
+   "featured": "けっ",
+   "example": {
+    "word": "決して",
+    "reading": "けっして",
+    "answer": "けっ"
+   },
+   "note": "決して is けっして. 決める is きめる.",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "抱",
+   "meaning": "hug; hold",
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "だ(く)",
+    "いだ(く)"
+   ],
+   "featured": "だき",
+   "example": {
+    "word": "抱き寄せる",
+    "reading": "だきよせる",
+    "answer": "だき"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "寄",
+   "meaning": "approach; lean toward",
+   "on": [
+    "キ"
+   ],
+   "kun": [
+    "よ(る)",
+    "よ(せる)"
+   ],
+   "featured": "よせる",
+   "example": {
+    "word": "抱き寄せる",
+    "reading": "だきよせる",
+    "answer": "よせる"
+   },
+   "note": "抱き寄せる uses よせる. リアル寄り uses より.",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "誕",
+   "meaning": "birth",
+   "on": [
+    "タン"
+   ],
+   "kun": [],
+   "featured": "たん",
+   "example": {
+    "word": "誕生日",
+    "reading": "たんじょうび",
+    "answer": "たん"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "買",
+   "meaning": "buy",
+   "on": [
+    "バイ"
+   ],
+   "kun": [
+    "か(う)"
+   ],
+   "featured": "かう",
+   "example": {
+    "word": "買う",
+    "reading": "かう",
+    "answer": "かう"
+   },
+   "note": "買う is かう. 買い与える uses かい.",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "kanji": "与",
+   "meaning": "give",
+   "on": [
+    "ヨ"
+   ],
+   "kun": [
+    "あた(える)"
+   ],
+   "featured": "あたえる",
+   "example": {
+    "word": "与える",
+    "reading": "あたえる",
+    "answer": "あたえる"
+   },
+   "note": "The song says 買い与える.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "曇",
+   "meaning": "cloudy",
+   "on": [
+    "ドン"
+   ],
+   "kun": [
+    "くも(る)"
+   ],
+   "featured": "くもり",
+   "example": {
+    "word": "曇り",
+    "reading": "くもり",
+    "answer": "くもり"
+   },
+   "note": "The song says 曇りのち雨.",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "雨",
+   "meaning": "rain",
+   "on": [
+    "ウ"
+   ],
+   "kun": [
+    "あめ"
+   ],
+   "featured": "あめ",
+   "example": {
+    "word": "雨",
+    "reading": "あめ",
+    "answer": "あめ"
+   },
+   "note": "",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "kanji": "寺",
+   "meaning": "temple",
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "てら"
+   ],
+   "featured": "てら",
+   "example": {
+    "word": "寺",
+    "reading": "てら",
+    "answer": "てら"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "階",
+   "meaning": "floor; stairs",
+   "on": [
+    "カイ"
+   ],
+   "kun": [],
+   "featured": "かい",
+   "example": {
+    "word": "階段",
+    "reading": "かいだん",
+    "answer": "かい"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "段",
+   "meaning": "step; grade",
+   "on": [
+    "ダン"
+   ],
+   "kun": [],
+   "featured": "だん",
+   "example": {
+    "word": "階段",
+    "reading": "かいだん",
+    "answer": "だん"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "転",
+   "meaning": "roll; tumble",
+   "on": [
+    "テン"
+   ],
+   "kun": [
+    "ころ(ぶ)",
+    "ころ(がる)"
+   ],
+   "featured": "ころぶ",
+   "example": {
+    "word": "転ぶ",
+    "reading": "ころぶ",
+    "answer": "ころぶ"
+   },
+   "note": "転ぶ is ころぶ. 転がす is ころがす.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "瞬",
+   "meaning": "blink; instant",
+   "on": [
+    "シュン"
+   ],
+   "kun": [
+    "またた(く)"
+   ],
+   "featured": "しゅん",
+   "example": {
+    "word": "瞬間",
+    "reading": "しゅんかん",
+    "answer": "しゅん"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "間",
+   "meaning": "interval; between",
+   "on": [
+    "カン",
+    "ケン"
+   ],
+   "kun": [
+    "あいだ",
+    "ま"
+   ],
+   "featured": "かん",
+   "example": {
+    "word": "瞬間",
+    "reading": "しゅんかん",
+    "answer": "かん"
+   },
+   "note": "瞬間 is しゅんかん. いつの間にか uses ま.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "指",
+   "meaning": "finger; point",
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "ゆび",
+    "さ(す)"
+   ],
+   "featured": "ゆび",
+   "example": {
+    "word": "指先",
+    "reading": "ゆびさき",
+    "answer": "ゆび"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "先",
+   "meaning": "tip; ahead",
+   "on": [
+    "セン"
+   ],
+   "kun": [
+    "さき"
+   ],
+   "featured": "さき",
+   "example": {
+    "word": "指先",
+    "reading": "ゆびさき",
+    "answer": "さき"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "触",
+   "meaning": "touch",
+   "on": [
+    "ショク"
+   ],
+   "kun": [
+    "ふ(れる)",
+    "さわ(る)"
+   ],
+   "featured": "ふれる",
+   "example": {
+    "word": "触れる",
+    "reading": "ふれる",
+    "answer": "ふれる"
+   },
+   "note": "The song says 触れた.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "一",
+   "meaning": "one",
+   "on": [
+    "イチ"
+   ],
+   "kun": [
+    "ひと(つ)"
+   ],
+   "featured": "いっ",
+   "example": {
+    "word": "一本",
+    "reading": "いっぽん",
+    "answer": "いっ"
+   },
+   "note": "一本 is いっぽん. 一番 is いちばん. 一つ is ひとつ.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "本",
+   "meaning": "book; origin; counter for long things",
+   "on": [
+    "ホン"
+   ],
+   "kun": [
+    "もと"
+   ],
+   "featured": "ぽん",
+   "example": {
+    "word": "一本",
+    "reading": "いっぽん",
+    "answer": "ぽん"
+   },
+   "note": "一本 is いっぽん. 本数 is ほんすう.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "藁",
+   "meaning": "straw",
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "わら"
+   ],
+   "featured": "わら",
+   "example": {
+    "word": "藁",
+    "reading": "わら",
+    "answer": "わら"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "最",
+   "meaning": "most",
+   "on": [
+    "サイ"
+   ],
+   "kun": [
+    "もっと(も)"
+   ],
+   "featured": "さい",
+   "example": {
+    "word": "最初",
+    "reading": "さいしょ",
+    "answer": "さい"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "初",
+   "meaning": "first; beginning",
+   "on": [
+    "ショ"
+   ],
+   "kun": [
+    "はじ(め)"
+   ],
+   "featured": "しょ",
+   "example": {
+    "word": "最初",
+    "reading": "さいしょ",
+    "answer": "しょ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "神",
+   "meaning": "god",
+   "on": [
+    "シン",
+    "ジン"
+   ],
+   "kun": [
+    "かみ"
+   ],
+   "featured": "かみ",
+   "example": {
+    "word": "神様",
+    "reading": "かみさま",
+    "answer": "かみ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "都",
+   "meaning": "capital; metropolis",
+   "on": [
+    "ト",
+    "ツ"
+   ],
+   "kun": [
+    "みやこ"
+   ],
+   "featured": "つ",
+   "example": {
+    "word": "都合",
+    "reading": "つごう",
+    "answer": "つ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "合",
+   "meaning": "fit; join",
+   "on": [
+    "ゴウ"
+   ],
+   "kun": [
+    "あ(う)"
+   ],
+   "featured": "ごう",
+   "example": {
+    "word": "都合",
+    "reading": "つごう",
+    "answer": "ごう"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "要",
+   "meaning": "need",
+   "on": [
+    "ヨウ"
+   ],
+   "kun": [
+    "い(る)"
+   ],
+   "featured": "いる",
+   "example": {
+    "word": "要る",
+    "reading": "いる",
+    "answer": "いる"
+   },
+   "note": "The song says 要らねぇなら.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "誰",
+   "meaning": "who",
+   "on": [
+    "スイ"
+   ],
+   "kun": [
+    "だれ"
+   ],
+   "featured": "だれ",
+   "example": {
+    "word": "誰",
+    "reading": "だれ",
+    "answer": "だれ"
+   },
+   "note": "The song says 誰かが笑う.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "交",
+   "meaning": "mix; exchange",
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "まじ(わる)",
+    "か(わす)"
+   ],
+   "featured": "こう",
+   "example": {
+    "word": "交換",
+    "reading": "こうかん",
+    "answer": "こう"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "換",
+   "meaning": "exchange",
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "か(える)"
+   ],
+   "featured": "かん",
+   "example": {
+    "word": "交換",
+    "reading": "こうかん",
+    "answer": "かん"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "舌",
+   "meaning": "tongue",
+   "on": [
+    "ゼツ"
+   ],
+   "kun": [
+    "した"
+   ],
+   "featured": "した",
+   "example": {
+    "word": "舌",
+    "reading": "した",
+    "answer": "した"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "変",
+   "meaning": "change; strange",
+   "on": [
+    "ヘン"
+   ],
+   "kun": [
+    "か(わる)",
+    "か(える)"
+   ],
+   "featured": "かわる",
+   "example": {
+    "word": "変わる",
+    "reading": "かわる",
+    "answer": "かわる"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "価",
+   "meaning": "value; price",
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "あたい"
+   ],
+   "featured": "ね",
+   "example": {
+    "word": "価値",
+    "reading": "ねだん",
+    "answer": "ね"
+   },
+   "note": "The song writes 価値(ねだん), its chosen reading. Usually 価値 is かち and ねだん is 値段.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "値",
+   "meaning": "value; price",
+   "on": [
+    "チ"
+   ],
+   "kun": [
+    "ね",
+    "あたい"
+   ],
+   "featured": "だん",
+   "example": {
+    "word": "価値",
+    "reading": "ねだん",
+    "answer": "だん"
+   },
+   "note": "The song writes 価値(ねだん), its chosen reading. The usual reading of 価値 is かち.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "話",
+   "meaning": "talk; story",
+   "on": [
+    "ワ"
+   ],
+   "kun": [
+    "はなし",
+    "はな(す)"
+   ],
+   "featured": "はなし",
+   "example": {
+    "word": "話",
+    "reading": "はなし",
+    "answer": "はなし"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "聞",
+   "meaning": "hear; ask",
+   "on": [
+    "ブン"
+   ],
+   "kun": [
+    "き(く)"
+   ],
+   "featured": "きく",
+   "example": {
+    "word": "聞く",
+    "reading": "きく",
+    "answer": "きく"
+   },
+   "note": "The song says 聞いたこと.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "違",
+   "meaning": "differ",
+   "on": [
+    "イ"
+   ],
+   "kun": [
+    "ちが(う)"
+   ],
+   "featured": "ちがう",
+   "example": {
+    "word": "違う",
+    "reading": "ちがう",
+    "answer": "ちがう"
+   },
+   "note": "The song says ちょっと違ぇぜ.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "行",
+   "meaning": "go",
+   "on": [
+    "コウ",
+    "ギョウ"
+   ],
+   "kun": [
+    "い(く)",
+    "おこな(う)"
+   ],
+   "featured": "い",
+   "example": {
+    "word": "行き着く",
+    "reading": "いきつく",
+    "answer": "い"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "地",
+   "meaning": "earth; ground",
+   "on": [
+    "チ",
+    "ジ"
+   ],
+   "kun": [],
+   "featured": "じ",
+   "example": {
+    "word": "地獄",
+    "reading": "じごく",
+    "answer": "じ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "獄",
+   "meaning": "prison",
+   "on": [
+    "ゴク"
+   ],
+   "kun": [],
+   "featured": "ごく",
+   "example": {
+    "word": "地獄",
+    "reading": "じごく",
+    "answer": "ごく"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "豪",
+   "meaning": "grand; powerful",
+   "on": [
+    "ゴウ"
+   ],
+   "kun": [],
+   "featured": "ごう",
+   "example": {
+    "word": "豪邸",
+    "reading": "ごうてい",
+    "answer": "ごう"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "邸",
+   "meaning": "mansion; residence",
+   "on": [
+    "テイ"
+   ],
+   "kun": [],
+   "featured": "てい",
+   "example": {
+    "word": "豪邸",
+    "reading": "ごうてい",
+    "answer": "てい"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "取",
+   "meaning": "take",
+   "on": [
+    "シュ"
+   ],
+   "kun": [
+    "と(る)"
+   ],
+   "featured": "トレ",
+   "example": {
+    "word": "取引",
+    "reading": "トレード",
+    "answer": "トレ"
+   },
+   "note": "The song writes 取引(トレード), its chosen reading. The usual reading is とりひき.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "引",
+   "meaning": "pull",
+   "on": [
+    "イン"
+   ],
+   "kun": [
+    "ひ(く)"
+   ],
+   "featured": "ード",
+   "example": {
+    "word": "取引",
+    "reading": "トレード",
+    "answer": "ード"
+   },
+   "note": "The song writes 取引(トレード), its chosen reading. The usual reading is とりひき. 引っ張る uses ひ.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "重",
+   "meaning": "heavy; pile up",
+   "on": [
+    "ジュウ"
+   ],
+   "kun": [
+    "おも(い)",
+    "かさ(ねる)"
+   ],
+   "featured": "かさねる",
+   "example": {
+    "word": "重ねる",
+    "reading": "かさねる",
+    "answer": "かさねる"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "増",
+   "meaning": "increase",
+   "on": [
+    "ゾウ"
+   ],
+   "kun": [
+    "ふ(える)",
+    "ま(す)"
+   ],
+   "featured": "ふえる",
+   "example": {
+    "word": "増える",
+    "reading": "ふえる",
+    "answer": "ふえる"
+   },
+   "note": "増える is ふえる. 増す is ます. 増やす is ふやす.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "桁",
+   "meaning": "digit; beam",
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "けた"
+   ],
+   "featured": "けた",
+   "example": {
+    "word": "桁",
+    "reading": "けた",
+    "answer": "けた"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "同",
+   "meaning": "same",
+   "on": [
+    "ドウ"
+   ],
+   "kun": [
+    "おな(じ)"
+   ],
+   "featured": "どう",
+   "example": {
+    "word": "同時",
+    "reading": "どうじ",
+    "answer": "どう"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "時",
+   "meaning": "time",
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "とき"
+   ],
+   "featured": "じ",
+   "example": {
+    "word": "同時",
+    "reading": "どうじ",
+    "answer": "じ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "呪",
+   "meaning": "curse",
+   "on": [
+    "ジュ"
+   ],
+   "kun": [
+    "のろ(う)"
+   ],
+   "featured": "のろい",
+   "example": {
+    "word": "呪い",
+    "reading": "のろい",
+    "answer": "のろい"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "魂",
+   "meaning": "soul",
+   "on": [
+    "コン"
+   ],
+   "kun": [
+    "たましい"
+   ],
+   "featured": "たましい",
+   "example": {
+    "word": "魂",
+    "reading": "たましい",
+    "answer": "たましい"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "売",
+   "meaning": "sell",
+   "on": [
+    "バイ"
+   ],
+   "kun": [
+    "う(る)"
+   ],
+   "featured": "うる",
+   "example": {
+    "word": "売る",
+    "reading": "うる",
+    "answer": "うる"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "女",
+   "meaning": "woman",
+   "on": [
+    "ジョ"
+   ],
+   "kun": [
+    "おんな"
+   ],
+   "featured": "おんな",
+   "example": {
+    "word": "女の子",
+    "reading": "おんなのこ",
+    "answer": "おんな"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "人",
+   "meaning": "person",
+   "on": [
+    "ジン",
+    "ニン"
+   ],
+   "kun": [
+    "ひと"
+   ],
+   "featured": "にん",
+   "example": {
+    "word": "人形",
+    "reading": "にんぎょう",
+    "answer": "にん"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "形",
+   "meaning": "shape; form",
+   "on": [
+    "ケイ",
+    "ギョウ"
+   ],
+   "kun": [
+    "かた",
+    "かたち"
+   ],
+   "featured": "ぎょう",
+   "example": {
+    "word": "人形",
+    "reading": "にんぎょう",
+    "answer": "ぎょう"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "渡",
+   "meaning": "cross; hand over",
+   "on": [
+    "ト"
+   ],
+   "kun": [
+    "わた(る)",
+    "わた(す)"
+   ],
+   "featured": "わたす",
+   "example": {
+    "word": "渡す",
+    "reading": "わたす",
+    "answer": "わたす"
+   },
+   "note": "The song says キャンディ渡したら.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "微",
+   "meaning": "slight",
+   "on": [
+    "ビ"
+   ],
+   "kun": [],
+   "featured": "ほほ",
+   "example": {
+    "word": "微笑み",
+    "reading": "ほほえみ",
+    "answer": "ほほ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "返",
+   "meaning": "return",
+   "on": [
+    "ヘン"
+   ],
+   "kun": [
+    "かえ(す)",
+    "かえ(る)"
+   ],
+   "featured": "がえし",
+   "example": {
+    "word": "微笑み返し",
+    "reading": "ほほえみがえし",
+    "answer": "がえし"
+   },
+   "note": "In 微笑み返し, 返し becomes がえし (rendaku). 返す on its own is かえす.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "次",
+   "meaning": "next",
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "つぎ"
+   ],
+   "featured": "つぎ",
+   "example": {
+    "word": "次",
+    "reading": "つぎ",
+    "answer": "つぎ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "街",
+   "meaning": "town; street",
+   "on": [
+    "ガイ",
+    "カイ"
+   ],
+   "kun": [
+    "まち"
+   ],
+   "featured": "まち",
+   "example": {
+    "word": "街",
+    "reading": "まち",
+    "answer": "まち"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "貨",
+   "meaning": "freight; goods",
+   "on": [
+    "カ"
+   ],
+   "kun": [],
+   "featured": "か",
+   "example": {
+    "word": "金貨",
+    "reading": "きんか",
+    "answer": "か"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "倍",
+   "meaning": "double; times",
+   "on": [
+    "バイ"
+   ],
+   "kun": [],
+   "featured": "ばい",
+   "example": {
+    "word": "倍",
+    "reading": "ばい",
+    "answer": "ばい"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "欲",
+   "meaning": "desire",
+   "on": [
+    "ヨク"
+   ],
+   "kun": [
+    "ほ(しい)"
+   ],
+   "featured": "ほし",
+   "example": {
+    "word": "欲しがる",
+    "reading": "ほしがる",
+    "answer": "ほし"
+   },
+   "note": "The song says 欲しがられた.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "牛",
+   "meaning": "cow",
+   "on": [
+    "ギュウ"
+   ],
+   "kun": [
+    "うし"
+   ],
+   "featured": "うし",
+   "example": {
+    "word": "牛",
+    "reading": "うし",
+    "answer": "うし"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "敷",
+   "meaning": "lay; spread",
+   "on": [
+    "フ"
+   ],
+   "kun": [
+    "し(く)"
+   ],
+   "featured": "しき",
+   "example": {
+    "word": "屋敷",
+    "reading": "やしき",
+    "answer": "しき"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "膨",
+   "meaning": "swell",
+   "on": [
+    "ボウ"
+   ],
+   "kun": [
+    "ふく(らむ)"
+   ],
+   "featured": "ふくらむ",
+   "example": {
+    "word": "膨らむ",
+    "reading": "ふくらむ",
+    "answer": "ふくらむ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "後",
+   "meaning": "after; behind",
+   "on": [
+    "ゴ",
+    "コウ"
+   ],
+   "kun": [
+    "うし(ろ)",
+    "あと"
+   ],
+   "featured": "うしろ",
+   "example": {
+    "word": "後ろ",
+    "reading": "うしろ",
+    "answer": "うしろ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "影",
+   "meaning": "shadow",
+   "on": [
+    "エイ"
+   ],
+   "kun": [
+    "かげ"
+   ],
+   "featured": "かげ",
+   "example": {
+    "word": "影",
+    "reading": "かげ",
+    "answer": "かげ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "肩",
+   "meaning": "shoulder",
+   "on": [
+    "ケン"
+   ],
+   "kun": [
+    "かた"
+   ],
+   "featured": "かた",
+   "example": {
+    "word": "肩",
+    "reading": "かた",
+    "answer": "かた"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "叩",
+   "meaning": "hit; knock",
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "たた(く)"
+   ],
+   "featured": "たたく",
+   "example": {
+    "word": "叩く",
+    "reading": "たたく",
+    "answer": "たたく"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "振",
+   "meaning": "shake; wave",
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "ふ(る)"
+   ],
+   "featured": "ふり",
+   "example": {
+    "word": "振り向く",
+    "reading": "ふりむく",
+    "answer": "ふり"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "負",
+   "meaning": "lose; bear",
+   "on": [
+    "フ"
+   ],
+   "kun": [
+    "ま(ける)",
+    "お(う)"
+   ],
+   "featured": "まけ",
+   "example": {
+    "word": "負け",
+    "reading": "まけ",
+    "answer": "まけ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "優",
+   "meaning": "kind; superior",
+   "on": [
+    "ユウ"
+   ],
+   "kun": [
+    "やさ(しい)"
+   ],
+   "featured": "やさ",
+   "example": {
+    "word": "優しさ",
+    "reading": "やさしさ",
+    "answer": "やさ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "混",
+   "meaning": "mix",
+   "on": [
+    "コン"
+   ],
+   "kun": [
+    "ま(ぜる)",
+    "こ(む)"
+   ],
+   "featured": "まぜる",
+   "example": {
+    "word": "混ぜる",
+    "reading": "まぜる",
+    "answer": "まぜる"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "思",
+   "meaning": "think",
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "おも(う)"
+   ],
+   "featured": "おもう",
+   "example": {
+    "word": "思う",
+    "reading": "おもう",
+    "answer": "おもう"
+   },
+   "note": "The song says 思った.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "涙",
+   "meaning": "tear (from the eye)",
+   "on": [
+    "ルイ"
+   ],
+   "kun": [
+    "なみだ"
+   ],
+   "featured": "なみだ",
+   "example": {
+    "word": "涙",
+    "reading": "なみだ",
+    "answer": "なみだ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "利",
+   "meaning": "profit; advantage",
+   "on": [
+    "リ"
+   ],
+   "kun": [
+    "き(く)"
+   ],
+   "featured": "り",
+   "example": {
+    "word": "利子",
+    "reading": "りし",
+    "answer": "り"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "息",
+   "meaning": "breath",
+   "on": [
+    "ソク"
+   ],
+   "kun": [
+    "いき"
+   ],
+   "featured": "いき",
+   "example": {
+    "word": "息",
+    "reading": "いき",
+    "answer": "いき"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "玄",
+   "meaning": "mysterious; dark",
+   "on": [
+    "ゲン"
+   ],
+   "kun": [],
+   "featured": "げん",
+   "example": {
+    "word": "玄関",
+    "reading": "げんかん",
+    "answer": "げん"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "関",
+   "meaning": "barrier; relate",
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "せき",
+    "かか(わる)"
+   ],
+   "featured": "かん",
+   "example": {
+    "word": "玄関",
+    "reading": "げんかん",
+    "answer": "かん"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "相",
+   "meaning": "mutual; each other",
+   "on": [
+    "ソウ",
+    "ショウ"
+   ],
+   "kun": [
+    "あい"
+   ],
+   "featured": "あい",
+   "example": {
+    "word": "相手",
+    "reading": "あいて",
+    "answer": "あい"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "鍵",
+   "meaning": "key",
+   "on": [
+    "ケン"
+   ],
+   "kun": [
+    "かぎ"
+   ],
+   "featured": "かぎ",
+   "example": {
+    "word": "鍵",
+    "reading": "かぎ",
+    "answer": "かぎ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "開",
+   "meaning": "open",
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "あ(ける)",
+    "ひら(く)"
+   ],
+   "featured": "あける",
+   "example": {
+    "word": "開ける",
+    "reading": "あける",
+    "answer": "あける"
+   },
+   "note": "The song says 「開けろ」.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "夜",
+   "meaning": "night",
+   "on": [
+    "ヤ"
+   ],
+   "kun": [
+    "よる",
+    "よ"
+   ],
+   "featured": "よる",
+   "example": {
+    "word": "夜",
+    "reading": "よる",
+    "answer": "よる"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "口",
+   "meaning": "mouth; opening",
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "くち"
+   ],
+   "featured": "こう",
+   "example": {
+    "word": "口座",
+    "reading": "こうざ",
+    "answer": "こう"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "座",
+   "meaning": "seat",
+   "on": [
+    "ザ"
+   ],
+   "kun": [
+    "すわ(る)"
+   ],
+   "featured": "ざ",
+   "example": {
+    "word": "口座",
+    "reading": "こうざ",
+    "answer": "ざ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "眩",
+   "meaning": "dazzling",
+   "on": [
+    "ゲン"
+   ],
+   "kun": [
+    "まぶ(しい)"
+   ],
+   "featured": "まぶ",
+   "example": {
+    "word": "眩しい",
+    "reading": "まぶしい",
+    "answer": "まぶ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "眠",
+   "meaning": "sleep",
+   "on": [
+    "ミン"
+   ],
+   "kun": [
+    "ねむ(る)"
+   ],
+   "featured": "ねむる",
+   "example": {
+    "word": "眠る",
+    "reading": "ねむる",
+    "answer": "ねむる"
+   },
+   "note": "The song says 眠れねぇ.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "昔",
+   "meaning": "long ago",
+   "on": [
+    "セキ"
+   ],
+   "kun": [
+    "むかし"
+   ],
+   "featured": "むかし",
+   "example": {
+    "word": "昔話",
+    "reading": "むかしばなし",
+    "answer": "むかし"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "番",
+   "meaning": "number; turn",
+   "on": [
+    "バン"
+   ],
+   "kun": [],
+   "featured": "ばん",
+   "example": {
+    "word": "一番",
+    "reading": "いちばん",
+    "answer": "ばん"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "宝",
+   "meaning": "treasure",
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "たから"
+   ],
+   "featured": "たから",
+   "example": {
+    "word": "宝",
+    "reading": "たから",
+    "answer": "たから"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "童",
+   "meaning": "child",
+   "on": [
+    "ドウ"
+   ],
+   "kun": [
+    "わらべ"
+   ],
+   "featured": "どう",
+   "example": {
+    "word": "童話",
+    "reading": "どうわ",
+    "answer": "どう"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "家",
+   "meaning": "house; home",
+   "on": [
+    "カ",
+    "ケ"
+   ],
+   "kun": [
+    "いえ",
+    "や"
+   ],
+   "featured": "いえ",
+   "example": {
+    "word": "家",
+    "reading": "いえ",
+    "answer": "いえ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "捨",
+   "meaning": "throw away",
+   "on": [
+    "シャ"
+   ],
+   "kun": [
+    "す(てる)"
+   ],
+   "featured": "すてる",
+   "example": {
+    "word": "捨てる",
+    "reading": "すてる",
+    "answer": "すてる"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "綺",
+   "meaning": "fine; beautiful",
+   "on": [
+    "キ"
+   ],
+   "kun": [],
+   "featured": "き",
+   "example": {
+    "word": "綺麗事",
+    "reading": "きれいごと",
+    "answer": "き"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "麗",
+   "meaning": "lovely",
+   "on": [
+    "レイ"
+   ],
+   "kun": [
+    "うるわ(しい)"
+   ],
+   "featured": "れい",
+   "example": {
+    "word": "綺麗事",
+    "reading": "きれいごと",
+    "answer": "れい"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "言",
+   "meaning": "say; word",
+   "on": [
+    "ゲン",
+    "ゴン"
+   ],
+   "kun": [
+    "い(う)",
+    "こと"
+   ],
+   "featured": "いう",
+   "example": {
+    "word": "言う",
+    "reading": "いう",
+    "answer": "いう"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "気",
+   "meaning": "spirit; feeling",
+   "on": [
+    "キ",
+    "ケ"
+   ],
+   "kun": [],
+   "featured": "き",
+   "example": {
+    "word": "気",
+    "reading": "き",
+    "answer": "き"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "飲",
+   "meaning": "drink",
+   "on": [
+    "イン"
+   ],
+   "kun": [
+    "の(む)"
+   ],
+   "featured": "のむ",
+   "example": {
+    "word": "飲む",
+    "reading": "のむ",
+    "answer": "のむ"
+   },
+   "note": "The song says 飲まれる前に.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "分",
+   "meaning": "part; minute; understand",
+   "on": [
+    "ブン",
+    "フン"
+   ],
+   "kun": [
+    "わ(かる)"
+   ],
+   "featured": "ぶん",
+   "example": {
+    "word": "自分",
+    "reading": "じぶん",
+    "answer": "ぶん"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "鎖",
+   "meaning": "chain",
+   "on": [
+    "サ"
+   ],
+   "kun": [
+    "くさり"
+   ],
+   "featured": "くさり",
+   "example": {
+    "word": "鎖",
+    "reading": "くさり",
+    "answer": "くさり"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "張",
+   "meaning": "stretch; spread",
+   "on": [
+    "チョウ"
+   ],
+   "kun": [
+    "は(る)"
+   ],
+   "featured": "ひっぱる",
+   "example": {
+    "word": "引っ張る",
+    "reading": "ひっぱる",
+    "answer": "ひっぱる"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "首",
+   "meaning": "neck",
+   "on": [
+    "シュ"
+   ],
+   "kun": [
+    "くび"
+   ],
+   "featured": "くび",
+   "example": {
+    "word": "首",
+    "reading": "くび",
+    "answer": "くび"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "締",
+   "meaning": "tighten",
+   "on": [
+    "テイ"
+   ],
+   "kun": [
+    "し(める)"
+   ],
+   "featured": "しめ",
+   "example": {
+    "word": "締めつける",
+    "reading": "しめつける",
+    "answer": "しめ"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "浅",
+   "meaning": "shallow",
+   "on": [
+    "セン"
+   ],
+   "kun": [
+    "あさ(い)"
+   ],
+   "featured": "あさい",
+   "example": {
+    "word": "浅い",
+    "reading": "あさい",
+    "answer": "あさい"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "財",
+   "meaning": "wealth",
+   "on": [
+    "ザイ",
+    "サイ"
+   ],
+   "kun": [],
+   "featured": "ざい",
+   "example": {
+    "word": "財",
+    "reading": "ざい",
+    "answer": "ざい"
+   },
+   "note": "",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "掴",
+   "meaning": "grab",
+   "on": [
+    "カク"
+   ],
+   "kun": [
+    "つか(む)"
+   ],
+   "featured": "つかむ",
+   "example": {
+    "word": "掴む",
+    "reading": "つかむ",
+    "answer": "つかむ"
+   },
+   "note": "The song says 掴んで.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "離",
+   "meaning": "separate",
+   "on": [
+    "リ"
+   ],
+   "kun": [
+    "はな(れる)",
+    "はな(す)"
+   ],
+   "featured": "はなす",
+   "example": {
+    "word": "離す",
+    "reading": "はなす",
+    "answer": "はなす"
+   },
+   "note": "離す and 放す are both はなす.",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "kanji": "放",
+   "meaning": "release; let go",
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "はな(す)"
+   ],
+   "featured": "はなす",
+   "example": {
+    "word": "放す",
+    "reading": "はなす",
+    "answer": "はなす"
+   },
+   "note": "放す and 離す are both はなす.",
+   "songs": [
+    "straw"
+   ]
+  }
+ ],
+ "words": [
+  {
+   "word": "部屋",
+   "reading": "へや",
+   "meaning": "a room",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "紅色",
+   "reading": "べにいろ",
+   "meaning": "crimson; deep red",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "壁",
+   "reading": "かべ",
+   "meaning": "a wall",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "架ける",
+   "reading": "かける",
+   "meaning": "to hang; to put up",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "散らばる",
+   "reading": "ちらばる",
+   "meaning": "to be scattered",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "花びら",
+   "reading": "はなびら",
+   "meaning": "a flower petal",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "香る",
+   "reading": "かおる",
+   "meaning": "to be fragrant",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "君",
+   "reading": "きみ",
+   "meaning": "you (casual)",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "居る",
+   "reading": "いる",
+   "meaning": "to be; to exist (of a person)",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "上",
+   "reading": "うえ",
+   "meaning": "above; on top",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "word": "目蓋",
+   "reading": "まぶた",
+   "meaning": "an eyelid",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "下ろす",
+   "reading": "おろす",
+   "meaning": "to lower",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "灰",
+   "reading": "はい",
+   "meaning": "ash",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "夢",
+   "reading": "ゆめ",
+   "meaning": "a dream",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "静か",
+   "reading": "しずか",
+   "meaning": "quiet",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "映画",
+   "reading": "えいが",
+   "meaning": "a movie",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "笑う",
+   "reading": "わらう",
+   "meaning": "to laugh; to smile",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "意味",
+   "reading": "いみ",
+   "meaning": "meaning",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "映し出す",
+   "reading": "うつしだす",
+   "meaning": "to project; to show",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "月",
+   "reading": "つき",
+   "meaning": "the moon",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "月型",
+   "reading": "つきがた",
+   "meaning": "moon-shaped",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "今",
+   "reading": "いま",
+   "meaning": "now",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "word": "紅い",
+   "reading": "あかい",
+   "meaning": "crimson; red",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "照らす",
+   "reading": "てらす",
+   "meaning": "to shine on; to light up",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "大好き",
+   "reading": "だいすき",
+   "meaning": "loving; really liking",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "浮かぶ",
+   "reading": "うかぶ",
+   "meaning": "to float; to come to mind",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "洗面台",
+   "reading": "せんめんだい",
+   "meaning": "a washbasin",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "飾り付ける",
+   "reading": "かざりつける",
+   "meaning": "to decorate",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "香水",
+   "reading": "こうすい",
+   "meaning": "perfume",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "白黒",
+   "reading": "しろくろ",
+   "meaning": "black and white",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "写真",
+   "reading": "しゃしん",
+   "meaning": "a photograph",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "泣く",
+   "reading": "なく",
+   "meaning": "to cry",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "word": "見える",
+   "reading": "みえる",
+   "meaning": "to be visible",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "物",
+   "reading": "もの",
+   "meaning": "a thing",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "全て",
+   "reading": "すべて",
+   "meaning": "everything; all",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "理由",
+   "reading": "りゆう",
+   "meaning": "a reason",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "何も",
+   "reading": "なにも",
+   "meaning": "nothing (with a negative)",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "染み付く",
+   "reading": "しみつく",
+   "meaning": "to be ingrained; to soak in",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "届く",
+   "reading": "とどく",
+   "meaning": "to reach",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "明日",
+   "reading": "あした",
+   "meaning": "tomorrow",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "出来る",
+   "reading": "できる",
+   "meaning": "to be made; to be able to",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "教会",
+   "reading": "きょうかい",
+   "meaning": "a church",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "賛美歌",
+   "reading": "さんびか",
+   "meaning": "a hymn",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "歌う",
+   "reading": "うたう",
+   "meaning": "to sing",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "子供",
+   "reading": "こども",
+   "meaning": "a child",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "目の前",
+   "reading": "めのまえ",
+   "meaning": "right in front of one's eyes",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "word": "通る",
+   "reading": "とおる",
+   "meaning": "to pass by",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "度",
+   "reading": "たび",
+   "meaning": "a time; an occasion",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "word": "俺",
+   "reading": "おれ",
+   "meaning": "I (rough, male)",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "心",
+   "reading": "こころ",
+   "meaning": "heart; mind",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "叫ぶ",
+   "reading": "さけぶ",
+   "meaning": "to shout",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "word": "忘れる",
+   "reading": "わすれる",
+   "meaning": "to forget",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "word": "事",
+   "reading": "こと",
+   "meaning": "a thing; a matter",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "過去",
+   "reading": "かこ",
+   "meaning": "the past",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "word": "信じる",
+   "reading": "しんじる",
+   "meaning": "to believe",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "word": "者",
+   "reading": "もの",
+   "meaning": "a person",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "救う",
+   "reading": "すくう",
+   "meaning": "to save; to rescue",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "word": "馬鹿",
+   "reading": "ばか",
+   "meaning": "a fool; foolish",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "回る",
+   "reading": "まわる",
+   "meaning": "to turn; to go around",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "続ける",
+   "reading": "つづける",
+   "meaning": "to continue",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "枯れる",
+   "reading": "かれる",
+   "meaning": "to wither",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "汗",
+   "reading": "あせ",
+   "meaning": "sweat",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "手",
+   "reading": "て",
+   "meaning": "a hand",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "中",
+   "reading": "なか",
+   "meaning": "inside",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "握る",
+   "reading": "にぎる",
+   "meaning": "to grip",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "自由",
+   "reading": "じゆう",
+   "meaning": "freedom; free",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "扉",
+   "reading": "とびら",
+   "meaning": "a door",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "閉ざす",
+   "reading": "とざす",
+   "meaning": "to shut; to close",
+   "songs": [
+    "red"
+   ]
+  },
+  {
+   "word": "肉",
+   "reading": "にく",
+   "meaning": "flesh; meat",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "割れ目",
+   "reading": "われめ",
+   "meaning": "a crack; a split",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "通う",
+   "reading": "かよう",
+   "meaning": "to go back and forth; to frequent",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "豚",
+   "reading": "ぶた",
+   "meaning": "a pig",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "問いかける",
+   "reading": "といかける",
+   "meaning": "to ask; to pose a question",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "満たす",
+   "reading": "みたす",
+   "meaning": "to fill; to satisfy",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "数",
+   "reading": "かず",
+   "meaning": "a number",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "金",
+   "reading": "かね",
+   "meaning": "money",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "撒く",
+   "reading": "まく",
+   "meaning": "to scatter; to sprinkle",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "失う",
+   "reading": "うしなう",
+   "meaning": "to lose",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "剥がれる",
+   "reading": "はがれる",
+   "meaning": "to peel off",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "堕ちる",
+   "reading": "おちる",
+   "meaning": "to fall; to sink",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "顔",
+   "reading": "かお",
+   "meaning": "a face",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "娘",
+   "reading": "むすめ",
+   "meaning": "a girl; a daughter",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "笑いかける",
+   "reading": "わらいかける",
+   "meaning": "to smile at",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "晴れ着",
+   "reading": "はれぎ",
+   "meaning": "a formal kimono; one's best clothes",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "下",
+   "reading": "した",
+   "meaning": "below; under",
+   "songs": [
+    "red",
+    "c"
+   ]
+  },
+  {
+   "word": "愛情",
+   "reading": "あいじょう",
+   "meaning": "love; affection",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "愛想笑い",
+   "reading": "あいそわらい",
+   "meaning": "a polite, forced smile",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "極めて",
+   "reading": "きわめて",
+   "meaning": "extremely",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "難しい",
+   "reading": "むずかしい",
+   "meaning": "difficult",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "回答",
+   "reading": "かいとう",
+   "meaning": "an answer; a reply",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "解る",
+   "reading": "わかる",
+   "meaning": "to understand",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "現実",
+   "reading": "げんじつ",
+   "meaning": "reality",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "見つめる",
+   "reading": "みつめる",
+   "meaning": "to gaze at; to stare at",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "両目",
+   "reading": "りょうめ",
+   "meaning": "both eyes",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "方",
+   "reading": "ほう",
+   "meaning": "side; direction",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "大事",
+   "reading": "だいじ",
+   "meaning": "important; precious",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "空",
+   "reading": "そら",
+   "meaning": "the sky",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "晴れ",
+   "reading": "はれ",
+   "meaning": "clear weather",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "晴れ日",
+   "reading": "はれび",
+   "meaning": "a sunny day",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "貴方",
+   "reading": "あなた",
+   "meaning": "you (polite)",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "貴方様",
+   "reading": "あなたさま",
+   "meaning": "you (very polite)",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "決して",
+   "reading": "けっして",
+   "meaning": "never (with a negative)",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "抱き寄せる",
+   "reading": "だきよせる",
+   "meaning": "to embrace; to pull close",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "大きい",
+   "reading": "おおきい",
+   "meaning": "big",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "誕生日",
+   "reading": "たんじょうび",
+   "meaning": "a birthday",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "愛",
+   "reading": "あい",
+   "meaning": "love",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "買う",
+   "reading": "かう",
+   "meaning": "to buy",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "与える",
+   "reading": "あたえる",
+   "meaning": "to give",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "今日",
+   "reading": "きょう",
+   "meaning": "today",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "曇り",
+   "reading": "くもり",
+   "meaning": "cloudy weather",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "雨",
+   "reading": "あめ",
+   "meaning": "rain",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "実際",
+   "reading": "じっさい",
+   "meaning": "actually; in fact",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "世界",
+   "reading": "せかい",
+   "meaning": "the world",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "生きる",
+   "reading": "いきる",
+   "meaning": "to live",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "何度",
+   "reading": "なんど",
+   "meaning": "how many times",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "死ぬ",
+   "reading": "しぬ",
+   "meaning": "to die",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "向かう",
+   "reading": "むかう",
+   "meaning": "to head toward",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "声",
+   "reading": "こえ",
+   "meaning": "a voice",
+   "songs": [
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "壊す",
+   "reading": "こわす",
+   "meaning": "to break; to destroy",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "殺す",
+   "reading": "ころす",
+   "meaning": "to kill",
+   "songs": [
+    "c"
+   ]
+  },
+  {
+   "word": "寺",
+   "reading": "てら",
+   "meaning": "a temple",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "階段",
+   "reading": "かいだん",
+   "meaning": "stairs",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "転ぶ",
+   "reading": "ころぶ",
+   "meaning": "to fall over; to tumble",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "瞬間",
+   "reading": "しゅんかん",
+   "meaning": "a moment; an instant",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "指先",
+   "reading": "ゆびさき",
+   "meaning": "a fingertip",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "触れる",
+   "reading": "ふれる",
+   "meaning": "to touch",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "一本",
+   "reading": "いっぽん",
+   "meaning": "one (long object)",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "藁",
+   "reading": "わら",
+   "meaning": "straw",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "最初",
+   "reading": "さいしょ",
+   "meaning": "the first; the beginning",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "神様",
+   "reading": "かみさま",
+   "meaning": "God; a god",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "都合",
+   "reading": "つごう",
+   "meaning": "convenience; circumstances",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "要る",
+   "reading": "いる",
+   "meaning": "to need",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "誰",
+   "reading": "だれ",
+   "meaning": "who",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "誰か",
+   "reading": "だれか",
+   "meaning": "someone",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "交換",
+   "reading": "こうかん",
+   "meaning": "an exchange",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "舌",
+   "reading": "した",
+   "meaning": "a tongue",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "転がす",
+   "reading": "ころがす",
+   "meaning": "to roll (something)",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "味",
+   "reading": "あじ",
+   "meaning": "taste; flavour",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "word": "変わる",
+   "reading": "かわる",
+   "meaning": "to change",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "価値",
+   "reading": "ねだん",
+   "meaning": "value; worth (the song's reading; usually かち)",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "上がる",
+   "reading": "あがる",
+   "meaning": "to rise; to go up",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "決める",
+   "reading": "きめる",
+   "meaning": "to decide",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "話",
+   "reading": "はなし",
+   "meaning": "a story; a talk",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "聞く",
+   "reading": "きく",
+   "meaning": "to hear; to listen",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "違う",
+   "reading": "ちがう",
+   "meaning": "to be different",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "行き着く",
+   "reading": "いきつく",
+   "meaning": "to arrive at; to end up",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "先",
+   "reading": "さき",
+   "meaning": "ahead; the destination",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "地獄",
+   "reading": "じごく",
+   "meaning": "hell",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "豪邸",
+   "reading": "ごうてい",
+   "meaning": "a grand mansion",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "取引",
+   "reading": "トレード",
+   "meaning": "a trade; a deal (the song's reading; usually とりひき)",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "重ねる",
+   "reading": "かさねる",
+   "meaning": "to pile up; to repeat",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "増える",
+   "reading": "ふえる",
+   "meaning": "to increase",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "桁",
+   "reading": "けた",
+   "meaning": "a digit; a place (in a number)",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "同時",
+   "reading": "どうじ",
+   "meaning": "the same time",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "呪い",
+   "reading": "のろい",
+   "meaning": "a curse",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "数える",
+   "reading": "かぞえる",
+   "meaning": "to count",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "何桁目",
+   "reading": "なんけため",
+   "meaning": "which digit; the ...-th digit",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "魂",
+   "reading": "たましい",
+   "meaning": "a soul",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "売る",
+   "reading": "うる",
+   "meaning": "to sell",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "女の子",
+   "reading": "おんなのこ",
+   "meaning": "a girl",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "壊れる",
+   "reading": "こわれる",
+   "meaning": "to break; to be broken",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "人形",
+   "reading": "にんぎょう",
+   "meaning": "a doll",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "渡す",
+   "reading": "わたす",
+   "meaning": "to hand over",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "微笑み",
+   "reading": "ほほえみ",
+   "meaning": "a smile",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "微笑み返し",
+   "reading": "ほほえみがえし",
+   "meaning": "giving back; returning a smile",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "次",
+   "reading": "つぎ",
+   "meaning": "next",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "街",
+   "reading": "まち",
+   "meaning": "a town; a street",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "金貨",
+   "reading": "きんか",
+   "meaning": "a gold coin",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "倍",
+   "reading": "ばい",
+   "meaning": "double; twice",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "欲しがる",
+   "reading": "ほしがる",
+   "meaning": "to want; to desire",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "牛",
+   "reading": "うし",
+   "meaning": "a cow",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "馬",
+   "reading": "うま",
+   "meaning": "a horse",
+   "songs": [
+    "red",
+    "straw"
+   ]
+  },
+  {
+   "word": "屋敷",
+   "reading": "やしき",
+   "meaning": "a mansion; an estate",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "膨らむ",
+   "reading": "ふくらむ",
+   "meaning": "to swell; to grow",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "後ろ",
+   "reading": "うしろ",
+   "meaning": "behind",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "影",
+   "reading": "かげ",
+   "meaning": "a shadow",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "肩",
+   "reading": "かた",
+   "meaning": "a shoulder",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "叩く",
+   "reading": "たたく",
+   "meaning": "to tap; to knock; to hit",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "振り向く",
+   "reading": "ふりむく",
+   "meaning": "to turn around",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "負け",
+   "reading": "まけ",
+   "meaning": "a loss; defeat",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "優しさ",
+   "reading": "やさしさ",
+   "meaning": "kindness",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "混ぜる",
+   "reading": "まぜる",
+   "meaning": "to mix",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "全部",
+   "reading": "ぜんぶ",
+   "meaning": "all; everything",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "思う",
+   "reading": "おもう",
+   "meaning": "to think",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "涙",
+   "reading": "なみだ",
+   "meaning": "tears",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "利子",
+   "reading": "りし",
+   "meaning": "interest (on money)",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "玄関",
+   "reading": "げんかん",
+   "meaning": "an entrance; a front door",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "前",
+   "reading": "まえ",
+   "meaning": "front; before",
+   "songs": [
+    "red",
+    "c",
+    "straw"
+   ]
+  },
+  {
+   "word": "相手",
+   "reading": "あいて",
+   "meaning": "a partner; the other party",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "増やす",
+   "reading": "ふやす",
+   "meaning": "to increase (something)",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "鍵",
+   "reading": "かぎ",
+   "meaning": "a key",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "本数",
+   "reading": "ほんすう",
+   "meaning": "the number (of long, thin things)",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "開ける",
+   "reading": "あける",
+   "meaning": "to open",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "夜",
+   "reading": "よる",
+   "meaning": "night",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "口座",
+   "reading": "こうざ",
+   "meaning": "a bank account",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "眩しい",
+   "reading": "まぶしい",
+   "meaning": "dazzling; glaring",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "閉じる",
+   "reading": "とじる",
+   "meaning": "to close",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "眠る",
+   "reading": "ねむる",
+   "meaning": "to sleep",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "昔話",
+   "reading": "むかしばなし",
+   "meaning": "an old tale; a folktale",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "最後",
+   "reading": "さいご",
+   "meaning": "the end; last",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "一番",
+   "reading": "いちばん",
+   "meaning": "the most; number one",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "宝",
+   "reading": "たから",
+   "meaning": "a treasure",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "寄り",
+   "reading": "より",
+   "meaning": "leaning toward; close to",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "童話",
+   "reading": "どうわ",
+   "meaning": "a fairy tale",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "家",
+   "reading": "いえ",
+   "meaning": "a house",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "捨てる",
+   "reading": "すてる",
+   "meaning": "to throw away",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "綺麗事",
+   "reading": "きれいごと",
+   "meaning": "pretty words; lip service",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "言う",
+   "reading": "いう",
+   "meaning": "to say",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "気",
+   "reading": "き",
+   "meaning": "spirit; mind; intention",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "飲む",
+   "reading": "のむ",
+   "meaning": "to drink; to swallow",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "自分",
+   "reading": "じぶん",
+   "meaning": "oneself",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "値段",
+   "reading": "プライス",
+   "meaning": "a price (the song's reading; usually ねだん)",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "来る",
+   "reading": "くる",
+   "meaning": "to come",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "鎖",
+   "reading": "くさり",
+   "meaning": "a chain",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "引っ張る",
+   "reading": "ひっぱる",
+   "meaning": "to pull",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "首",
+   "reading": "くび",
+   "meaning": "a neck",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "笑顔",
+   "reading": "えがお",
+   "meaning": "a smiling face",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "息",
+   "reading": "いき",
+   "meaning": "breath",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "浅い",
+   "reading": "あさい",
+   "meaning": "shallow",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "財",
+   "reading": "ざい",
+   "meaning": "wealth; riches",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "掴む",
+   "reading": "つかむ",
+   "meaning": "to grab; to grasp",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "離す",
+   "reading": "はなす",
+   "meaning": "to let go; to separate",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "放す",
+   "reading": "はなす",
+   "meaning": "to release; to let go",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "締めつける",
+   "reading": "しめつける",
+   "meaning": "to tighten; to squeeze",
+   "songs": [
+    "straw"
+   ]
+  },
+  {
+   "word": "間",
+   "reading": "ま",
+   "meaning": "a moment; an interval",
+   "songs": [
+    "straw"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "ro01",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "部屋",
+     "r": "へや"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "壁",
+     "r": "かべ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "架",
+     "r": "か"
+    },
+    {
+     "t": "けた。"
+    }
+   ],
+   "english": "I hung a photo on the wall of the room.",
+   "target": "壁",
+   "reading": "かべ",
+   "meaning": "a wall"
+  },
+  {
+   "id": "ro02",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "赤",
+     "r": "あか"
+    },
+    {
+     "t": "い"
+    },
+    {
+     "t": "花",
+     "r": "はな"
+    },
+    {
+     "t": "びらが"
+    },
+    {
+     "t": "床",
+     "r": "ゆか"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "散らばっている",
+     "r": "ちらばっている"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "english": "Red petals are scattered on the floor.",
+   "target": "散らばっている",
+   "reading": "ちらばっている",
+   "meaning": "are scattered"
+  },
+  {
+   "id": "ro03",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "赤",
+     "r": "あか"
+    },
+    {
+     "t": "い"
+    },
+    {
+     "t": "ランプが"
+    },
+    {
+     "t": "静",
+     "r": "しず"
+    },
+    {
+     "t": "かに"
+    },
+    {
+     "t": "部屋",
+     "r": "へや"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "照らす",
+     "r": "てらす"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "english": "A red lamp quietly lights the room.",
+   "target": "照らす",
+   "reading": "てらす",
+   "meaning": "to light up"
+  },
+  {
+   "id": "ro04",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "洗面台",
+     "r": "せんめんだい"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "香水",
+     "r": "こうすい"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "並",
+     "r": "なら"
+    },
+    {
+     "t": "んでいる。"
+    }
+   ],
+   "english": "Bottles of perfume are lined up on the washbasin.",
+   "target": "香水",
+   "reading": "こうすい",
+   "meaning": "perfume"
+  },
+  {
+   "id": "ro05",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "白黒",
+     "r": "しろくろ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "見",
+     "r": "み"
+    },
+    {
+     "t": "ると、"
+    },
+    {
+     "t": "昔",
+     "r": "むかし"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "思",
+     "r": "おも"
+    },
+    {
+     "t": "い"
+    },
+    {
+     "t": "出",
+     "r": "だ"
+    },
+    {
+     "t": "す。"
+    }
+   ],
+   "english": "When I look at black-and-white photos, I remember the old days.",
+   "target": "白黒",
+   "reading": "しろくろ",
+   "meaning": "black and white"
+  },
+  {
+   "id": "ro06",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "子",
+     "r": "こ"
+    },
+    {
+     "t": "どもたちが"
+    },
+    {
+     "t": "教会",
+     "r": "きょうかい"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "賛美歌",
+     "r": "さんびか"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "歌",
+     "r": "うた"
+    },
+    {
+     "t": "っている。"
+    }
+   ],
+   "english": "The children are singing hymns in the church.",
+   "target": "賛美歌",
+   "reading": "さんびか",
+   "meaning": "a hymn"
+  },
+  {
+   "id": "ro07",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "何",
+     "r": "なに"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "理由",
+     "r": "りゆう"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "ないのに、"
+    },
+    {
+     "t": "涙",
+     "r": "なみだ"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "出",
+     "r": "で"
+    },
+    {
+     "t": "た。"
+    }
+   ],
+   "english": "Tears came even though there was no reason.",
+   "target": "理由",
+   "reading": "りゆう",
+   "meaning": "a reason"
+  },
+  {
+   "id": "ro08",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "明日",
+     "r": "あした"
+    },
+    {
+     "t": "のことは"
+    },
+    {
+     "t": "誰",
+     "r": "だれ"
+    },
+    {
+     "t": "にも"
+    },
+    {
+     "t": "分",
+     "r": "わ"
+    },
+    {
+     "t": "からない。"
+    }
+   ],
+   "english": "Nobody knows about tomorrow.",
+   "target": "明日",
+   "reading": "あした",
+   "meaning": "tomorrow"
+  },
+  {
+   "id": "ro09",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "過去",
+     "r": "かこ"
+    },
+    {
+     "t": "のことは"
+    },
+    {
+     "t": "忘",
+     "r": "わす"
+    },
+    {
+     "t": "れられない。"
+    }
+   ],
+   "english": "I cannot forget the past.",
+   "target": "過去",
+   "reading": "かこ",
+   "meaning": "the past"
+  },
+  {
+   "id": "ro10",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "目の前",
+     "r": "めのまえ"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "通",
+     "r": "とお"
+    },
+    {
+     "t": "った。"
+    }
+   ],
+   "english": "A train passed right in front of me.",
+   "target": "目の前",
+   "reading": "めのまえ",
+   "meaning": "right in front of one's eyes"
+  },
+  {
+   "id": "ro11",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "汗ばんだ",
+     "r": "あせばんだ"
+    },
+    {
+     "t": "手",
+     "r": "て"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "ドアを"
+    },
+    {
+     "t": "開",
+     "r": "あ"
+    },
+    {
+     "t": "けた。"
+    }
+   ],
+   "english": "I opened the door with a sweaty hand.",
+   "target": "汗ばんだ",
+   "reading": "あせばんだ",
+   "meaning": "sweaty"
+  },
+  {
+   "id": "ro12",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "扉",
+     "r": "とびら"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "閉",
+     "r": "と"
+    },
+    {
+     "t": "ざされたままだった。"
+    }
+   ],
+   "english": "The door stayed shut.",
+   "target": "扉",
+   "reading": "とびら",
+   "meaning": "a door"
+  },
+  {
+   "id": "ro13",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "もっと"
+    },
+    {
+     "t": "自由",
+     "r": "じゆう"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "生",
+     "r": "い"
+    },
+    {
+     "t": "きたい。"
+    }
+   ],
+   "english": "I want to live more freely.",
+   "target": "自由",
+   "reading": "じゆう",
+   "meaning": "freedom; free"
+  },
+  {
+   "id": "ro14",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "映画",
+     "r": "えいが"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "意味",
+     "r": "いみ"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "よく"
+    },
+    {
+     "t": "分",
+     "r": "わ"
+    },
+    {
+     "t": "からなかった。"
+    }
+   ],
+   "english": "I didn't really understand what the film meant.",
+   "target": "意味",
+   "reading": "いみ",
+   "meaning": "meaning"
+  },
+  {
+   "id": "ro15",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "夢",
+     "r": "ゆめ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "中",
+     "r": "なか"
+    },
+    {
+     "t": "で、"
+    },
+    {
+     "t": "友",
+     "r": "とも"
+    },
+    {
+     "t": "だちの"
+    },
+    {
+     "t": "顔",
+     "r": "かお"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "浮かんだ",
+     "r": "うかんだ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "english": "In my dream, my friend's face came to mind.",
+   "target": "浮かんだ",
+   "reading": "うかんだ",
+   "meaning": "came to mind"
+  },
+  {
+   "id": "ro16",
+   "song": "red",
+   "source": "original",
+   "parts": [
+    {
+     "t": "回り続ける",
+     "r": "まわりつづける"
+    },
+    {
+     "t": "メリーゴーラウンドを"
+    },
+    {
+     "t": "見",
+     "r": "み"
+    },
+    {
+     "t": "ていた。"
+    }
+   ],
+   "english": "I was watching a carousel that kept turning.",
+   "target": "回り続ける",
+   "reading": "まわりつづける",
+   "meaning": "to keep turning"
+  },
+  {
+   "id": "rs01",
+   "song": "red",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "紅色",
+     "r": "べにいろ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "壁",
+     "r": "かべ"
+    }
+   ],
+   "english": "a crimson wall",
+   "target": "紅色",
+   "reading": "べにいろ",
+   "meaning": "crimson"
+  },
+  {
+   "id": "rs02",
+   "song": "red",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "白黒",
+     "r": "しろくろ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん"
+    }
+   ],
+   "english": "a black-and-white photograph",
+   "target": "写真",
+   "reading": "しゃしん",
+   "meaning": "a photograph"
+  },
+  {
+   "id": "rs03",
+   "song": "red",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "教会",
+     "r": "きょうかい"
+    },
+    {
+     "t": "賛美歌",
+     "r": "さんびか"
+    }
+   ],
+   "english": "a church hymn",
+   "target": "賛美歌",
+   "reading": "さんびか",
+   "meaning": "a hymn"
+  },
+  {
+   "id": "rs04",
+   "song": "red",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "届",
+     "r": "とど"
+    },
+    {
+     "t": "かない"
+    },
+    {
+     "t": "明日",
+     "r": "あした"
+    }
+   ],
+   "english": "a tomorrow that cannot be reached",
+   "target": "明日",
+   "reading": "あした",
+   "meaning": "tomorrow"
+  },
+  {
+   "id": "rs05",
+   "song": "red",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "扉",
+     "r": "とびら"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "閉",
+     "r": "と"
+    },
+    {
+     "t": "ざしたまま"
+    }
+   ],
+   "english": "the door left shut",
+   "target": "扉",
+   "reading": "とびら",
+   "meaning": "a door"
+  },
+  {
+   "id": "co01",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "豚",
+     "r": "ぶた"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "肉",
+     "r": "にく"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "食",
+     "r": "た"
+    },
+    {
+     "t": "べる"
+    },
+    {
+     "t": "動物",
+     "r": "どうぶつ"
+    },
+    {
+     "t": "だ。"
+    }
+   ],
+   "english": "A pig is an animal that eats meat.",
+   "target": "豚",
+   "reading": "ぶた",
+   "meaning": "a pig"
+  },
+  {
+   "id": "co02",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "壁",
+     "r": "かべ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "割れ目",
+     "r": "われめ"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "風",
+     "r": "かぜ"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "入",
+     "r": "はい"
+    },
+    {
+     "t": "る。"
+    }
+   ],
+   "english": "Wind comes in through a crack in the wall.",
+   "target": "割れ目",
+   "reading": "われめ",
+   "meaning": "a crack"
+  },
+  {
+   "id": "co03",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "お金",
+     "r": "かね"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "ばらまいても、"
+    },
+    {
+     "t": "心",
+     "r": "こころ"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "満たされない",
+     "r": "みたされない"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "english": "Even if you scatter money around, your heart is not satisfied.",
+   "target": "満たされない",
+   "reading": "みたされない",
+   "meaning": "is not satisfied"
+  },
+  {
+   "id": "co04",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "娘",
+     "r": "むすめ"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "晴れ着",
+     "r": "はれぎ"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "着",
+     "r": "き"
+    },
+    {
+     "t": "て、ほほえんだ。"
+    }
+   ],
+   "english": "My daughter put on her best kimono and smiled.",
+   "target": "晴れ着",
+   "reading": "はれぎ",
+   "meaning": "a formal kimono"
+  },
+  {
+   "id": "co05",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "彼",
+     "r": "かれ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "愛想笑い",
+     "r": "あいそわらい"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "気",
+     "r": "き"
+    },
+    {
+     "t": "になった。"
+    }
+   ],
+   "english": "His polite, forced smile bothered me.",
+   "target": "愛想笑い",
+   "reading": "あいそわらい",
+   "meaning": "a polite, forced smile"
+  },
+  {
+   "id": "co06",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "現実",
+     "r": "げんじつ"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "見",
+     "r": "み"
+    },
+    {
+     "t": "つめることが"
+    },
+    {
+     "t": "大事",
+     "r": "だいじ"
+    },
+    {
+     "t": "だ。"
+    }
+   ],
+   "english": "It is important to look at reality.",
+   "target": "現実",
+   "reading": "げんじつ",
+   "meaning": "reality"
+  },
+  {
+   "id": "co07",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "難",
+     "r": "むずか"
+    },
+    {
+     "t": "しい"
+    },
+    {
+     "t": "問題",
+     "r": "もんだい"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "回答",
+     "r": "かいとう"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "考",
+     "r": "かんが"
+    },
+    {
+     "t": "えた。"
+    }
+   ],
+   "english": "I thought about the answer to a difficult question.",
+   "target": "回答",
+   "reading": "かいとう",
+   "meaning": "an answer"
+  },
+  {
+   "id": "co08",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "今日",
+     "r": "きょう"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "曇り",
+     "r": "くもり"
+    },
+    {
+     "t": "のち"
+    },
+    {
+     "t": "雨",
+     "r": "あめ"
+    },
+    {
+     "t": "らしい。"
+    }
+   ],
+   "english": "Apparently today will be cloudy, then rainy.",
+   "target": "曇り",
+   "reading": "くもり",
+   "meaning": "cloudy weather"
+  },
+  {
+   "id": "co09",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "誕生日",
+     "r": "たんじょうび"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "友",
+     "r": "とも"
+    },
+    {
+     "t": "だちから"
+    },
+    {
+     "t": "プレゼントを"
+    },
+    {
+     "t": "もらった。"
+    }
+   ],
+   "english": "I got a present from a friend on my birthday.",
+   "target": "誕生日",
+   "reading": "たんじょうび",
+   "meaning": "a birthday"
+  },
+  {
+   "id": "co10",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "大",
+     "r": "おお"
+    },
+    {
+     "t": "きな"
+    },
+    {
+     "t": "手",
+     "r": "て"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "子",
+     "r": "こ"
+    },
+    {
+     "t": "どもを"
+    },
+    {
+     "t": "抱き寄せた",
+     "r": "だきよせた"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "english": "He pulled the child close with his big hands.",
+   "target": "抱き寄せた",
+   "reading": "だきよせた",
+   "meaning": "pulled close; embraced"
+  },
+  {
+   "id": "co11",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "決して",
+     "r": "けっして"
+    },
+    {
+     "t": "忘",
+     "r": "わす"
+    },
+    {
+     "t": "れないと"
+    },
+    {
+     "t": "約束",
+     "r": "やくそく"
+    },
+    {
+     "t": "した。"
+    }
+   ],
+   "english": "I promised I would never forget.",
+   "target": "決して",
+   "reading": "けっして",
+   "meaning": "never"
+  },
+  {
+   "id": "co12",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "何度",
+     "r": "なんど"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "大",
+     "r": "おお"
+    },
+    {
+     "t": "きな"
+    },
+    {
+     "t": "声",
+     "r": "こえ"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "叫",
+     "r": "さけ"
+    },
+    {
+     "t": "んだ。"
+    }
+   ],
+   "english": "I shouted loudly many times.",
+   "target": "何度",
+   "reading": "なんど",
+   "meaning": "how many times"
+  },
+  {
+   "id": "co13",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "声",
+     "r": "こえ"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "出",
+     "r": "だ"
+    },
+    {
+     "t": "して"
+    },
+    {
+     "t": "笑",
+     "r": "わら"
+    },
+    {
+     "t": "った。"
+    }
+   ],
+   "english": "I laughed out loud.",
+   "target": "声",
+   "reading": "こえ",
+   "meaning": "a voice"
+  },
+  {
+   "id": "co14",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "この"
+    },
+    {
+     "t": "世界",
+     "r": "せかい"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "愛",
+     "r": "あい"
+    },
+    {
+     "t": "したいと"
+    },
+    {
+     "t": "思",
+     "r": "おも"
+    },
+    {
+     "t": "う。"
+    }
+   ],
+   "english": "I think I want to love this world.",
+   "target": "世界",
+   "reading": "せかい",
+   "meaning": "the world"
+  },
+  {
+   "id": "co15",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "実際",
+     "r": "じっさい"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "見",
+     "r": "み"
+    },
+    {
+     "t": "ると、"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん"
+    },
+    {
+     "t": "より"
+    },
+    {
+     "t": "きれいだった。"
+    }
+   ],
+   "english": "Seeing it in person, it was prettier than in the photo.",
+   "target": "実際",
+   "reading": "じっさい",
+   "meaning": "actually; in fact"
+  },
+  {
+   "id": "co16",
+   "song": "c",
+   "source": "original",
+   "parts": [
+    {
+     "t": "壊れた",
+     "r": "こわれた"
+    },
+    {
+     "t": "人形",
+     "r": "にんぎょう"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "直",
+     "r": "なお"
+    },
+    {
+     "t": "した。"
+    }
+   ],
+   "english": "I fixed the broken doll.",
+   "target": "壊れた",
+   "reading": "こわれた",
+   "meaning": "broken"
+  },
+  {
+   "id": "cs01",
+   "song": "c",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "晴れ着",
+     "r": "はれぎ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "下",
+     "r": "した"
+    }
+   ],
+   "english": "under the formal kimono",
+   "target": "晴れ着",
+   "reading": "はれぎ",
+   "meaning": "a formal kimono"
+  },
+  {
+   "id": "cs02",
+   "song": "c",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "現実",
+     "r": "げんじつ"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "見",
+     "r": "み"
+    },
+    {
+     "t": "つめる"
+    },
+    {
+     "t": "両目",
+     "r": "りょうめ"
+    }
+   ],
+   "english": "both eyes looking at reality",
+   "target": "両目",
+   "reading": "りょうめ",
+   "meaning": "both eyes"
+  },
+  {
+   "id": "cs03",
+   "song": "c",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "今日",
+     "r": "きょう"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "曇り",
+     "r": "くもり"
+    },
+    {
+     "t": "のち"
+    },
+    {
+     "t": "雨",
+     "r": "あめ"
+    }
+   ],
+   "english": "today, cloudy then rain",
+   "target": "曇り",
+   "reading": "くもり",
+   "meaning": "cloudy weather"
+  },
+  {
+   "id": "cs04",
+   "song": "c",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "目",
+     "r": "め"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "前",
+     "r": "まえ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "世界",
+     "r": "せかい"
+    }
+   ],
+   "english": "the world in front of me",
+   "target": "世界",
+   "reading": "せかい",
+   "meaning": "the world"
+  },
+  {
+   "id": "cs05",
+   "song": "c",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "大",
+     "r": "おお"
+    },
+    {
+     "t": "きな"
+    },
+    {
+     "t": "貴方",
+     "r": "あなた"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "手",
+     "r": "て"
+    }
+   ],
+   "english": "your big hand",
+   "target": "貴方",
+   "reading": "あなた",
+   "meaning": "you"
+  },
+  {
+   "id": "so01",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "寺",
+     "r": "てら"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "階段",
+     "r": "かいだん"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "上",
+     "r": "のぼ"
+    },
+    {
+     "t": "ると、"
+    },
+    {
+     "t": "息",
+     "r": "いき"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "切",
+     "r": "き"
+    },
+    {
+     "t": "れた。"
+    }
+   ],
+   "english": "Climbing the temple stairs left me out of breath.",
+   "target": "階段",
+   "reading": "かいだん",
+   "meaning": "stairs"
+  },
+  {
+   "id": "so02",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "転",
+     "r": "ころ"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "瞬間",
+     "r": "しゅんかん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "何",
+     "r": "なに"
+    },
+    {
+     "t": "かが"
+    },
+    {
+     "t": "指先",
+     "r": "ゆびさき"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "触",
+     "r": "ふ"
+    },
+    {
+     "t": "れた。"
+    }
+   ],
+   "english": "The moment I fell, something touched my fingertips.",
+   "target": "瞬間",
+   "reading": "しゅんかん",
+   "meaning": "a moment"
+  },
+  {
+   "id": "so03",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "最初",
+     "r": "さいしょ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "拾",
+     "r": "ひろ"
+    },
+    {
+     "t": "ったものを"
+    },
+    {
+     "t": "大事",
+     "r": "だいじ"
+    },
+    {
+     "t": "にした。"
+    }
+   ],
+   "english": "I treasured the thing I picked up first.",
+   "target": "最初",
+   "reading": "さいしょ",
+   "meaning": "the first"
+  },
+  {
+   "id": "so04",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "神様",
+     "r": "かみさま"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "声",
+     "r": "こえ"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "聞",
+     "r": "き"
+    },
+    {
+     "t": "こえたような"
+    },
+    {
+     "t": "気",
+     "r": "き"
+    },
+    {
+     "t": "がした。"
+    }
+   ],
+   "english": "I felt as if I had heard the voice of a god.",
+   "target": "神様",
+   "reading": "かみさま",
+   "meaning": "God; a god"
+  },
+  {
+   "id": "so05",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "キャンディと"
+    },
+    {
+     "t": "人形",
+     "r": "にんぎょう"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "交換",
+     "r": "こうかん"
+    },
+    {
+     "t": "した。"
+    }
+   ],
+   "english": "I swapped a candy for a doll.",
+   "target": "交換",
+   "reading": "こうかん",
+   "meaning": "an exchange"
+  },
+  {
+   "id": "so06",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "この"
+    },
+    {
+     "t": "スープは"
+    },
+    {
+     "t": "味",
+     "r": "あじ"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "うすい。"
+    }
+   ],
+   "english": "This soup has a weak taste.",
+   "target": "味",
+   "reading": "あじ",
+   "meaning": "taste"
+  },
+  {
+   "id": "so07",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "だれが"
+    },
+    {
+     "t": "この"
+    },
+    {
+     "t": "ルールを"
+    },
+    {
+     "t": "決めた",
+     "r": "きめた"
+    },
+    {
+     "t": "のだろう。"
+    }
+   ],
+   "english": "I wonder who decided this rule.",
+   "target": "決めた",
+   "reading": "きめた",
+   "meaning": "decided"
+  },
+  {
+   "id": "so08",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "取引",
+     "r": "とりひき"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "重",
+     "r": "かさ"
+    },
+    {
+     "t": "ねて、"
+    },
+    {
+     "t": "お金",
+     "r": "かね"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "増",
+     "r": "ふ"
+    },
+    {
+     "t": "えた。"
+    }
+   ],
+   "english": "By making one trade after another, the money grew.",
+   "target": "取引",
+   "reading": "とりひき",
+   "meaning": "a trade; a deal"
+  },
+  {
+   "id": "so09",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "銀行",
+     "r": "ぎんこう"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "口座",
+     "r": "こうざ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "数字",
+     "r": "すうじ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "桁",
+     "r": "けた"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "増",
+     "r": "ふ"
+    },
+    {
+     "t": "えた。"
+    }
+   ],
+   "english": "The number of digits in the bank account grew.",
+   "target": "桁",
+   "reading": "けた",
+   "meaning": "a digit"
+  },
+  {
+   "id": "so10",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "昔話",
+     "r": "むかしばなし"
+    },
+    {
+     "t": "では、わらしべが"
+    },
+    {
+     "t": "宝物",
+     "r": "たからもの"
+    },
+    {
+     "t": "になる。"
+    }
+   ],
+   "english": "In the old tale, a piece of straw becomes a treasure.",
+   "target": "昔話",
+   "reading": "むかしばなし",
+   "meaning": "an old tale"
+  },
+  {
+   "id": "so11",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "地獄",
+     "r": "じごく"
+    },
+    {
+     "t": "のような"
+    },
+    {
+     "t": "暑",
+     "r": "あつ"
+    },
+    {
+     "t": "い"
+    },
+    {
+     "t": "日",
+     "r": "ひ"
+    },
+    {
+     "t": "だった。"
+    }
+   ],
+   "english": "It was a hellishly hot day.",
+   "target": "地獄",
+   "reading": "じごく",
+   "meaning": "hell"
+  },
+  {
+   "id": "so12",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "女",
+     "r": "おんな"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "子",
+     "r": "こ"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "壊",
+     "r": "こわ"
+    },
+    {
+     "t": "れた"
+    },
+    {
+     "t": "人形",
+     "r": "にんぎょう"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "抱",
+     "r": "だ"
+    },
+    {
+     "t": "いて"
+    },
+    {
+     "t": "泣",
+     "r": "な"
+    },
+    {
+     "t": "いていた。"
+    }
+   ],
+   "english": "The girl was crying, holding a broken doll.",
+   "target": "人形",
+   "reading": "にんぎょう",
+   "meaning": "a doll"
+  },
+  {
+   "id": "so13",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "次",
+     "r": "つぎ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "街",
+     "r": "まち"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "金貨",
+     "r": "きんか"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "見",
+     "r": "み"
+    },
+    {
+     "t": "つけた。"
+    }
+   ],
+   "english": "In the next town I found a gold coin.",
+   "target": "金貨",
+   "reading": "きんか",
+   "meaning": "a gold coin"
+  },
+  {
+   "id": "so14",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "屋敷",
+     "r": "やしき"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "玄関",
+     "r": "げんかん"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "友",
+     "r": "とも"
+    },
+    {
+     "t": "だちを"
+    },
+    {
+     "t": "待",
+     "r": "ま"
+    },
+    {
+     "t": "った。"
+    }
+   ],
+   "english": "I waited for my friend at the entrance of the mansion.",
+   "target": "玄関",
+   "reading": "げんかん",
+   "meaning": "an entrance"
+  },
+  {
+   "id": "so15",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "振り向く",
+     "r": "ふりむく"
+    },
+    {
+     "t": "と、"
+    },
+    {
+     "t": "後",
+     "r": "うし"
+    },
+    {
+     "t": "ろに"
+    },
+    {
+     "t": "影",
+     "r": "かげ"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "あった。"
+    }
+   ],
+   "english": "When I turned around, there was a shadow behind me.",
+   "target": "振り向く",
+   "reading": "ふりむく",
+   "meaning": "to turn around"
+  },
+  {
+   "id": "so16",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "夜",
+     "r": "よる"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "ノックの"
+    },
+    {
+     "t": "音",
+     "r": "おと"
+    },
+    {
+     "t": "がして、"
+    },
+    {
+     "t": "眠れなかった",
+     "r": "ねむれなかった"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "english": "There was a knock at night, and I couldn't sleep.",
+   "target": "眠れなかった",
+   "reading": "ねむれなかった",
+   "meaning": "could not sleep"
+  },
+  {
+   "id": "so17",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "鍵",
+     "r": "かぎ"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "三",
+     "r": "さん"
+    },
+    {
+     "t": "本",
+     "r": "ぼん"
+    },
+    {
+     "t": "持",
+     "r": "も"
+    },
+    {
+     "t": "っている。"
+    }
+   ],
+   "english": "I have three keys.",
+   "target": "鍵",
+   "reading": "かぎ",
+   "meaning": "a key"
+  },
+  {
+   "id": "so18",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "綺麗事",
+     "r": "きれいごと"
+    },
+    {
+     "t": "ばかり"
+    },
+    {
+     "t": "言",
+     "r": "い"
+    },
+    {
+     "t": "わないでほしい。"
+    }
+   ],
+   "english": "I wish you wouldn't just say pretty words.",
+   "target": "綺麗事",
+   "reading": "きれいごと",
+   "meaning": "pretty words; lip service"
+  },
+  {
+   "id": "so19",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "自分",
+     "r": "じぶん"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "値段",
+     "r": "ねだん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "自分",
+     "r": "じぶん"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "決",
+     "r": "き"
+    },
+    {
+     "t": "める。"
+    }
+   ],
+   "english": "You decide your own price yourself.",
+   "target": "値段",
+   "reading": "ねだん",
+   "meaning": "a price"
+  },
+  {
+   "id": "so20",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "鎖",
+     "r": "くさり"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "引",
+     "r": "ひ"
+    },
+    {
+     "t": "っ"
+    },
+    {
+     "t": "張",
+     "r": "ぱ"
+    },
+    {
+     "t": "ると、"
+    },
+    {
+     "t": "音",
+     "r": "おと"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "した。"
+    }
+   ],
+   "english": "When I pulled the chain, it made a sound.",
+   "target": "鎖",
+   "reading": "くさり",
+   "meaning": "a chain"
+  },
+  {
+   "id": "so21",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "笑顔",
+     "r": "えがお"
+    },
+    {
+     "t": "でも、"
+    },
+    {
+     "t": "息",
+     "r": "いき"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "浅い",
+     "r": "あさい"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "疲",
+     "r": "つか"
+    },
+    {
+     "t": "れて"
+    },
+    {
+     "t": "見",
+     "r": "み"
+    },
+    {
+     "t": "える。"
+    }
+   ],
+   "english": "Even with a smile, shallow breathing makes you look tired.",
+   "target": "浅い",
+   "reading": "あさい",
+   "meaning": "shallow"
+  },
+  {
+   "id": "so22",
+   "song": "straw",
+   "source": "original",
+   "parts": [
+    {
+     "t": "最後",
+     "r": "さいご"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "手",
+     "r": "て"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "放した",
+     "r": "はなした"
+    },
+    {
+     "t": "のは"
+    },
+    {
+     "t": "彼",
+     "r": "かれ"
+    },
+    {
+     "t": "だった。"
+    }
+   ],
+   "english": "The one who finally let go was him.",
+   "target": "放した",
+   "reading": "はなした",
+   "meaning": "let go; released"
+  },
+  {
+   "id": "ss01",
+   "song": "straw",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "寺",
+     "r": "てら"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "階段",
+     "r": "かいだん"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "転",
+     "r": "ころ"
+    },
+    {
+     "t": "んだ"
+    },
+    {
+     "t": "瞬間",
+     "r": "しゅんかん"
+    }
+   ],
+   "english": "the moment I fell on the temple stairs",
+   "target": "瞬間",
+   "reading": "しゅんかん",
+   "meaning": "a moment"
+  },
+  {
+   "id": "ss02",
+   "song": "straw",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "一本",
+     "r": "いっぽん"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "藁",
+     "r": "わら"
+    }
+   ],
+   "english": "a single straw",
+   "target": "藁",
+   "reading": "わら",
+   "meaning": "straw"
+  },
+  {
+   "id": "ss03",
+   "song": "straw",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "行",
+     "r": "い"
+    },
+    {
+     "t": "き"
+    },
+    {
+     "t": "着",
+     "r": "つ"
+    },
+    {
+     "t": "く"
+    },
+    {
+     "t": "先",
+     "r": "さき"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "地獄",
+     "r": "じごく"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "豪邸",
+     "r": "ごうてい"
+    }
+   ],
+   "english": "where it ends up is a mansion in hell",
+   "target": "豪邸",
+   "reading": "ごうてい",
+   "meaning": "a grand mansion"
+  },
+  {
+   "id": "ss04",
+   "song": "straw",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "何桁目",
+     "r": "なんけため"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "魂",
+     "r": "たましい"
+    },
+    {
+     "t": "売",
+     "r": "う"
+    },
+    {
+     "t": "る？"
+    }
+   ],
+   "english": "at which digit do you sell your soul?",
+   "target": "魂",
+   "reading": "たましい",
+   "meaning": "a soul"
+  },
+  {
+   "id": "ss05",
+   "song": "straw",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "心",
+     "r": "こころ"
+    },
+    {
+     "t": "だけじゃ"
+    },
+    {
+     "t": "家",
+     "r": "いえ"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "買",
+     "r": "か"
+    },
+    {
+     "t": "えねぇ"
+    }
+   ],
+   "english": "a heart alone can't even buy a house",
+   "target": "家",
+   "reading": "いえ",
+   "meaning": "a house"
+  },
+  {
+   "id": "ss06",
+   "song": "straw",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "自分",
+     "r": "じぶん"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "値段",
+     "r": "ねだん"
+    },
+    {
+     "t": "(プライス)"
+    },
+    {
+     "t": "決",
+     "r": "き"
+    },
+    {
+     "t": "めとけよ"
+    }
+   ],
+   "english": "decide your own price",
+   "target": "値段",
+   "reading": "ねだん",
+   "meaning": "a price (the song sings プライス)"
+  },
+  {
+   "id": "ss07",
+   "song": "straw",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "藁",
+     "r": "わら"
+    },
+    {
+     "t": "はいつの"
+    },
+    {
+     "t": "間",
+     "r": "ま"
+    },
+    {
+     "t": "にか"
+    },
+    {
+     "t": "鎖",
+     "r": "くさり"
+    },
+    {
+     "t": "みてぇだ"
+    }
+   ],
+   "english": "before I knew it, the straw was like a chain",
+   "target": "鎖",
+   "reading": "くさり",
+   "meaning": "a chain"
+  },
+  {
+   "id": "ss08",
+   "song": "straw",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "取引",
+     "r": "とりひき"
+    },
+    {
+     "t": "(トレード)"
+    },
+    {
+     "t": "重",
+     "r": "かさ"
+    },
+    {
+     "t": "ねて"
+    },
+    {
+     "t": "ゼロが"
+    },
+    {
+     "t": "増",
+     "r": "ふ"
+    },
+    {
+     "t": "える"
+    }
+   ],
+   "english": "as the trades pile up, the zeros grow",
+   "target": "取引",
+   "reading": "とりひき",
+   "meaning": "a trade (the song sings トレード)"
+  },
+  {
+   "id": "ss09",
+   "song": "straw",
+   "source": "snippet",
+   "parts": [
+    {
+     "t": "口座",
+     "r": "こうざ"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "桁",
+     "r": "けた"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "眩しい",
+     "r": "まぶしい"
+    },
+    {
+     "t": "のに"
+    }
+   ],
+   "english": "even though the digits in the account are dazzling",
+   "target": "眩しい",
+   "reading": "まぶしい",
+   "meaning": "dazzling"
+  }
+ ]
+}

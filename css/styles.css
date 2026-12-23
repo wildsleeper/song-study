@@ -1,0 +1,268 @@
+@font-face {
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/noto-sans-jp-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/noto-sans-jp-700.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #141311;
+  --card: #211f1c;
+  --ink: #f4efe6;
+  --muted: #b3aa9d;
+  --line: #3c3832;
+  --accent: #e4c48a;
+  --good: #9dceb0;
+  --miss: #e3a99a;
+  --mark: #3a3426;
+}
+
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+body {
+  min-height: 100vh;
+}
+
+main {
+  width: min(760px, calc(100% - 28px));
+  margin: 0 auto;
+  padding: 28px 0 64px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px 22px 18px;
+  margin: 0 0 16px;
+}
+
+h1, h2, h3, p { margin: 0 0 12px; }
+
+h1 {
+  font-size: clamp(2.2rem, 6vw, 3.4rem);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+h2 { font-size: 1.15rem; letter-spacing: 0.02em; }
+
+.kicker {
+  margin: 0 0 6px;
+  color: var(--accent);
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.en-title, .quiet, .english, .note, .readings {
+  color: var(--muted);
+}
+
+.ja, .hero, .word, .sentence, .choice.ja, .reveal {
+  font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "WenQuanYi Micro Hei", "Droid Sans Fallback", sans-serif;
+}
+
+.hero {
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: clamp(4.5rem, 18vw, 7rem);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.word {
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+  font-weight: 700;
+}
+
+.meaning-line {
+  text-align: center;
+  font-size: clamp(1.4rem, 4vw, 1.8rem);
+}
+
+.sentence {
+  text-align: center;
+  font-size: clamp(1.45rem, 4.5vw, 2rem);
+  font-weight: 700;
+  line-height: 2.2;
+}
+
+ruby rt {
+  font-size: 0.45em;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.target {
+  background: var(--mark);
+  color: var(--accent);
+  border-radius: 0.2em;
+  padding: 0 0.08em;
+}
+
+.picks, .choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  min-height: 52px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #2a2723;
+  cursor: pointer;
+}
+
+button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.go {
+  width: 100%;
+  background: var(--accent);
+  color: #231c10;
+  font-weight: 700;
+  border: 0;
+}
+
+.ghost {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.choice { text-align: center; padding: 10px; }
+.choice.ja { font-size: 1.25rem; }
+
+.choice.is-right {
+  border-color: var(--good);
+  color: var(--good);
+}
+
+.choice.is-miss {
+  border-color: var(--miss);
+  color: var(--miss);
+}
+
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+  margin-bottom: 12px;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+}
+
+.hud button { min-height: 40px; padding: 0 12px; }
+#end { margin-left: auto; }
+
+.source {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-size: 0.82rem;
+}
+
+.good { color: var(--good); }
+.miss { color: var(--miss); }
+.reveal { font-size: 1.15rem; }
+
+.progress, .missed { list-style: none; padding: 0; margin: 0; }
+
+.progress li, .missed li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+
+.board {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 18px;
+}
+
+.board ol { margin: 0; padding-left: 1.2rem; }
+.board h3 { font-size: 1rem; margin: 0 0 6px; }
+
+.save { display: grid; gap: 8px; margin-top: 8px; }
+.save input {
+  min-height: 48px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #181714;
+  padding: 0 12px;
+}
+
+@media (max-width: 640px) {
+  .picks, .choices, .board { grid-template-columns: 1fr; }
+  .progress li { flex-direction: column; gap: 2px; }
+}
+
+/* Three-song additions */
+.picks.songs { grid-template-columns: 1fr 1fr; }
+
+.mixall {
+  width: 100%;
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  border-style: dashed;
+  font-weight: 700;
+}
+
+.tags { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.tags .kicker, .tags .source { margin: 0; }
+
+.song-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-size: 0.82rem;
+}
+
+.song-about { padding: 6px 0 10px; border-top: 1px solid var(--line); }
+.song-about h3 { margin: 8px 0 4px; font-size: 1.15rem; }
+.song-about p { margin: 4px 0; }
+
+.missed li { flex-wrap: wrap; }

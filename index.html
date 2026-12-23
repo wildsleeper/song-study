@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="A vocabulary deck for three songs.">
+  <title>Three songs · song study</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main id="app">
+    <section id="loading" class="card">
+      <h1>Opening the deck…</h1>
+    </section>
+    <section id="error" class="card" hidden>
+      <h1>The deck did not open</h1>
+      <p>Open this page from the site, not as a loose file.</p>
+    </section>
+
+    <section id="home" hidden>
+      <header class="mast">
+        <p class="kicker">Song study · three songs</p>
+        <h1 id="song-title" lang="ja">三つの歌</h1>
+        <p id="song-en" class="en-title">RED…[em] · C · Straw to hell</p>
+      </header>
+
+      <section class="card">
+        <h2>Song</h2>
+        <div class="picks songs" role="group" aria-label="Song">
+          <button type="button" data-song="all" aria-pressed="true">All songs</button>
+          <button type="button" data-song="red" aria-pressed="false">RED…[em]</button>
+          <button type="button" data-song="c" aria-pressed="false">C</button>
+          <button type="button" data-song="straw" aria-pressed="false" lang="en">Straw to hell</button>
+        </div>
+        <h2>Mode</h2>
+        <div class="picks" role="group" aria-label="Study mode">
+          <button type="button" data-mode="kanji" aria-pressed="true">Kanji</button>
+          <button type="button" data-mode="word" aria-pressed="false">Words</button>
+          <button type="button" data-mode="sentence" aria-pressed="false">Sentences</button>
+          <button type="button" data-mode="mixed" aria-pressed="false">Mixed</button>
+        </div>
+        <button type="button" class="mixall" id="mix-all">Mix all songs: kanji, words and sentences from all three songs</button>
+        <h2>Clock</h2>
+        <div class="picks" role="group" aria-label="Timer">
+          <button type="button" data-seconds="0" aria-pressed="true">Off</button>
+          <button type="button" data-seconds="60" aria-pressed="false">60 seconds</button>
+          <button type="button" data-seconds="90" aria-pressed="false">90 seconds</button>
+        </div>
+        <p id="length-note" class="quiet"></p>
+        <button type="button" class="go" id="start">Start</button>
+      </section>
+
+      <aside class="about card">
+        <h2>About the songs</h2>
+        <div id="about-songs"></div>
+        <p class="quiet">A deck for an adult learner. Short song fragments are marked as snippets. The longer sentences are original. Straw to hell is Benny Herrmann's own song; the bracketed music directions in it are not part of the lyrics.</p>
+      </aside>
+
+      <section class="card">
+        <h2 id="progress-title">Progress</h2>
+        <ul id="home-progress" class="progress"></ul>
+      </section>
+
+      <section class="card">
+        <h2 id="board-title">Scoreboard</h2>
+        <div id="home-board" class="board"></div>
+      </section>
+    </section>
+
+    <section id="play" class="card play" hidden>
+      <div class="hud">
+        <span id="score">Score 0</span>
+        <span id="streak">Streak 0</span>
+        <span id="clock">0 / 10</span>
+        <button type="button" id="pause" hidden>Pause</button>
+        <button type="button" id="end">End round</button>
+      </div>
+      <p class="tags"><span id="badge" class="kicker">Kanji</span> <span id="song-tag" class="song-tag"></span> <span id="source" class="source" hidden>Original sentence</span></p>
+      <h2 id="prompt">How is the highlighted kanji read in this word?</h2>
+      <div id="body"></div>
+      <div id="choices" class="choices"></div>
+      <div id="extra" hidden></div>
+      <button type="button" class="go" id="next" hidden>Next</button>
+    </section>
+
+    <section id="results" hidden>
+      <section class="card">
+        <p class="kicker" id="result-kicker">Round over</p>
+        <h1 id="result-title">0 points</h1>
+        <p id="result-detail"></p>
+        <h2>Missed this round</h2>
+        <ul id="missed" class="missed"></ul>
+        <form class="save" action="#">
+          <label for="name">Name</label>
+          <input id="name" name="name" maxlength="16" autocomplete="nickname" placeholder="Your name">
+          <button type="button" class="go" id="save-score">Save score</button>
+          <p id="save-note" class="quiet"></p>
+        </form>
+        <button type="button" class="ghost" id="again">Back</button>
+      </section>
+      <section class="card">
+        <h2 id="result-progress-title">Progress</h2>
+        <ul id="result-progress" class="progress"></ul>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
